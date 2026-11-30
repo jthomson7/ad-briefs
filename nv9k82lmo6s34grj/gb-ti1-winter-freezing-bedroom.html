@@ -352,6 +352,23 @@ button:focus-visible,a:focus-visible,.in:focus-visible,select:focus-visible{outl
     return '<div class="f"><div class="f-l">Full voiceover script'+(editing() ? ' (edit the lines in the scenes below)' : '')+':</div><div class="fullscript">'+rows+'</div>'
       + '<button class="mini" data-act="copyscript" data-text="'+esc(plain)+'">Copy script</button></div>';
   }
+  // GitHub Pages takes ~30-60 s to publish after a share; a link opened before then is a 404.
+  // So hold the link back until the server confirms the new copy is actually being served.
+  function waitLive(b, link){
+    var tries = 0;
+    say("Publishing to the editor site… wait for \"Live\" before opening the link (usually under a minute).", "");
+    (function check(){
+      api("GET", "/api/live?id=" + encodeURIComponent(b.id)).then(function(s){
+        if (s.live){
+          b.siteLink = link; render(); copyText(link);
+          say("Live (link copied): " + link + " · Same link every time you re-share this brief. Paste it in the growth guide's LINK TO BRIEF.", "good");
+        } else if (s.failed){
+          say("The upload to the editor site failed, so the link won't work yet. Try Share with editor again; if it keeps failing, ask Claude to check guard-blinds/brief-site.", "err");
+        } else if (++tries < 36){ setTimeout(check, 5000); }
+        else say("Still not live after 3 minutes: " + link + " · GitHub may be slow. Try the link again in a few minutes, or ask Claude to check the site.", "err");
+      }).catch(function(){ if (++tries < 36) setTimeout(check, 5000); });
+    })();
+  }
   function copyText(t){
     if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t);
     var ta = document.createElement("textarea"); ta.value = t; document.body.appendChild(ta); ta.select();
@@ -630,7 +647,7 @@ button:focus-visible,a:focus-visible,.in:focus-visible,select:focus-visible{outl
       api("POST", "/api/export/" + encodeURIComponent(briefs[cur].id)).then(function(r){
         busy = false;
         var note = r.embedded && r.embedded.length ? " " + r.embedded.length + " clip(s) aren't in the Drive folder yet, so they're packed inside the file: " + r.embedded.join(", ") + "." : "";
-        if (r.link){ briefs[cur].siteLink = r.link; render(); copyText(r.link); say("Brief link (copied, live in about a minute): " + r.link + " · Same link every time you re-share this brief. Paste it in the growth guide's LINK TO BRIEF.", "good"); }
+        if (r.link){ waitLive(briefs[cur], r.link); }
         else say("Saved " + r.file + " (" + r.mb + " MB) in " + r.folder + ". " + (r.linked ? r.linked + " clips play from Google Drive. " : "") + "Send that file to the editor; it opens in any browser, read-only." + note, note ? "err" : "good");
       }).catch(function(err){ busy = false; say("Couldn't build the file: " + err.message, "err"); });
       return;
