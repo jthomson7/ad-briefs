@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guard Blinds · CRID0310 · Daylight keeps her awake · women 45+ (drama) – brief</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
+<style>
+/* Layout: a Milanote-style brief board. One brief at a time, picked from the dropdown top left.
+   Three zones read left to right, split by dotted rules: the brief, the ad structure (hooks merge into the hold,
+   then the CTA), and the editing notes. White cards with a purple top edge on a grey board. Zones stack when narrow. */
+:root{
+  --bg:#ECEDF0; --surface:#FFFFFF; --sunk:#F5F5F8; --ink:#1E1F24; --muted:#6A6E79; --line:#DEDFE4; --line-strong:#B9BCC6;
+  --accent:#7A4FD3; --accent-ink:#FFFFFF; --accent-soft:#F0EAFC;
+  --insp:#6A47C8; --insp-soft:#EEE8FB; --imit:#B4400F; --imit-soft:#FBE7DC; --iter:#2A7A2F; --iter-soft:#E1F1E2;
+  --danger:#B42318; --ok:#2A7A2F;
+  --f-head:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --f-body:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --r:4px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#121317; --surface:#1C1D23; --sunk:#17181D; --ink:#E9E9EE; --muted:#A0A3AD; --line:#2D2F37; --line-strong:#4A4D58;
+  --accent:#AD8BFF; --accent-ink:#1A1030; --accent-soft:#2B2340;
+  --insp:#AD8BFF; --insp-soft:#2B2340; --imit:#F38B5E; --imit-soft:#3A2116; --iter:#6FCB73; --iter-soft:#17301A;
+  --danger:#FF7B6E; --ok:#6FCB73; color-scheme:dark;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body)}
+img{max-width:100%}
+[hidden]{display:none!important}
+#app{max-width:1600px;margin:0 auto;padding-inline:clamp(16px,3vw,40px);padding-block:18px 80px}
+a{color:var(--accent)}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,.in:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Top bar */
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:40px}
+.picker{display:flex;align-items:center;gap:10px;min-width:0;max-width:100%}
+.picker label{font-size:13px;color:var(--muted)}
+.picker select{font:500 15px/1.3 var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:var(--r);padding:8px 12px;max-width:min(460px,70vw);min-width:0;cursor:pointer}
+.picker select:disabled{opacity:.6;cursor:default}
+.badge{font-size:13px;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-end}
+.btn{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);padding:8px 16px;border-radius:var(--r);font-weight:500;font-size:14px}
+.btn:hover{border-color:var(--ink)}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{filter:brightness(1.07);border-color:var(--accent)}
+.btn-danger{color:var(--danger)}
+.btn[disabled]{opacity:.55;cursor:default}
+.note{font-size:13px;color:var(--muted);max-width:420px}
+.note.err{color:var(--danger)}
+.note.good{color:var(--ok)}
+
+/* Title */
+.title{text-align:center;padding-block:44px 40px}
+.title h1{font:700 clamp(30px,3.6vw,46px)/1.1 var(--f-head);margin:0;text-wrap:balance}
+.sub{margin-top:10px;color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px}
+.status{display:inline-block;padding:1px 10px;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-size:13px;font-weight:500}
+.title-edit{display:grid;gap:10px;max-width:760px;margin-inline:auto;padding-block:36px 32px}
+
+/* Board */
+.board{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) minmax(0,270px);align-items:start}
+.zone{display:grid;gap:22px;min-width:0;align-content:start;padding-inline:clamp(16px,1.8vw,32px)}
+.zone:first-child{padding-left:0}
+.zone:last-child{padding-right:0}
+.zone + .zone{border-left:2px dotted var(--accent)}
+.zone-h{justify-self:center;background:var(--accent);color:var(--accent-ink);font:700 15px/1 var(--f-head);letter-spacing:.06em;text-transform:uppercase;padding:14px 26px;border-radius:2px;margin-bottom:8px;text-align:center}
+@media (max-width:1180px){
+  .board{grid-template-columns:minmax(0,1fr)}
+  .zone{padding-inline:0}
+  .zone + .zone{border-left:0;border-top:2px dotted var(--accent);padding-top:36px;margin-top:36px}
+}
+
+.card{background:var(--surface);border-top:4px solid var(--accent);border-radius:2px;box-shadow:0 1px 2px rgba(20,20,40,.06);padding:22px 24px;display:grid;gap:16px;min-width:0;align-content:start}
+.card-h{display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;font:700 15px/1.3 var(--f-head);text-transform:uppercase;letter-spacing:.04em;position:relative;min-height:24px}
+.card-h .tools{position:absolute;right:-10px;top:-8px}
+.f{display:grid;gap:4px;min-width:0}
+.f-l{font:700 14px/1.3 var(--f-head);text-transform:uppercase;letter-spacing:.03em}
+.f-v{overflow-wrap:anywhere}
+.center{text-align:center}
+.big{font:700 clamp(20px,1.7vw,24px)/1.3 var(--f-head);text-align:center;text-wrap:balance;overflow-wrap:anywhere}
+.big-sub{margin-top:10px;font-size:14px;line-height:1.5;text-align:center}
+.empty{font-size:14px;color:var(--muted);font-style:italic;text-align:center}
+.stack{display:grid;gap:4px;text-align:center;font:700 19px/1.5 var(--f-head);text-transform:uppercase}
+.ticks{list-style:none;margin:0;padding:0;display:grid;gap:4px;text-align:center}
+.ticks li::before{content:"✓  ";color:var(--accent);font-weight:600}
+
+/* Inputs (edit mode) */
+.in{width:100%;font:inherit;font-size:15px;color:var(--ink);background:var(--sunk);border:1px solid var(--line);border-radius:var(--r);padding:8px 10px;resize:none;overflow:hidden;min-width:0}
+.in::placeholder{color:var(--muted);opacity:.85}
+.in-big{font:700 18px/1.3 var(--f-head)}
+.f-hint{font-size:13px;color:var(--muted)}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.mini{border:1px dashed var(--line-strong);background:transparent;color:var(--muted);border-radius:var(--r);padding:6px 12px;font-size:14px}
+.mini:hover{color:var(--ink);border-color:var(--ink)}
+.x{border:0;background:transparent;color:var(--muted);font-size:20px;line-height:1;padding:4px 8px;border-radius:var(--r)}
+.x:hover{color:var(--danger);background:var(--sunk)}
+.add-row{display:flex;flex-wrap:wrap;gap:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--sunk);color:var(--muted);border-radius:var(--r);padding:6px 10px;font-size:14px}
+.chip.on{border-color:var(--accent);background:var(--accent-soft);color:var(--ink)}
+.boxed{display:grid;gap:10px;padding:12px;border:1px dashed var(--line-strong);border-radius:var(--r);position:relative}
+.boxed > .tools{position:absolute;right:2px;top:2px}
+
+/* Structure */
+.row{display:grid;grid-template-columns:repeat(var(--n,3),minmax(160px,1fr));gap:18px;overflow-x:auto;padding-bottom:2px}
+.row > .card{padding:18px 12px}
+.frame{position:relative;width:100%;max-width:320px;margin-inline:auto;aspect-ratio:var(--ar,9/16);background:var(--surface);border:1px solid var(--line-strong);border-radius:14px;overflow:hidden}
+/* hook headlines sit in the lower part of the upper third (Josh, 2026-11-12); captions go in the middle */
+.frame-text{position:absolute;left:50%;top:29%;transform:translate(-50%,-50%);display:inline-block;white-space:pre;text-align:center;font:700 18px/1.3 var(--f-head);color:var(--ink)}
+.frame-cap{font-size:12px;color:var(--muted);text-align:center;margin-top:6px}
+.join{position:relative;height:56px;margin-inline:calc(100% / var(--n, 1) / 2);margin-block:-22px}
+.join::before{content:"";position:absolute;left:0;right:0;top:0;height:28px;border:2px solid var(--line-strong);border-top:0}
+.join.single::before{left:50%;right:auto;width:0;border-right:0}
+.join::after{content:"";position:absolute;left:50%;top:28px;bottom:0;border-left:2px solid var(--line-strong);transform:translateX(-1px)}
+.down{position:relative;height:40px;margin-block:-22px}
+.down::after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:2px solid var(--line-strong);transform:translateX(-1px)}
+.narrow{max-width:560px;width:100%;margin-inline:auto;display:grid;gap:22px}
+
+/* Media */
+.media{display:grid;gap:10px}
+.mi{margin:0;position:relative;min-width:0}
+.mi video,.mi img{display:block;width:100%;max-height:520px;object-fit:contain;background:#000;border-radius:2px}
+.mi img{background:var(--sunk)}
+.mi audio{width:100%;display:block}
+.mi figcaption{font-size:13px;color:var(--muted);margin-top:6px;overflow-wrap:anywhere;text-align:center}
+.mi .dl{display:inline-block;margin-left:8px;font-weight:600;color:var(--accent)}
+.dlr{display:block;margin-top:2px}.dlr .dl{margin:0 5px}
+.dv{position:relative;display:block;width:100%;padding:0;border:0;background:#000;border-radius:2px;cursor:pointer;min-height:120px}
+.dv img{display:block;width:100%;max-height:520px;object-fit:contain;opacity:.85}
+.dv-play{position:absolute;inset:0;margin:auto;width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.92);color:#111;font-size:20px;line-height:52px;text-align:center}
+.dv-lab{position:absolute;left:8px;bottom:8px;font-size:11px;font-weight:600;color:#fff;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:2px}
+.dv-frame{display:block;width:100%;aspect-ratio:9/16;max-height:520px;border:0;background:#000;border-radius:2px}
+.row .dv img,.sc .dv img{max-height:190px}
+.row .dv-frame,.sc .dv-frame{max-height:320px}
+.scenes{display:grid;gap:12px}
+.sc{display:grid;grid-template-columns:34px minmax(0,1fr) 22px minmax(0,1.25fr);gap:8px;align-items:start}
+.fmt{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:8px 16px;border-radius:99px;background:var(--accent);color:#fff;font-weight:700;font-size:15px}
+.fmt-l{font-size:11px;text-transform:uppercase;letter-spacing:.06em;opacity:.8;font-weight:600}
+.memo{max-width:1100px;margin:0 auto 28px;border:2px solid var(--accent);border-radius:12px;background:var(--surface);padding:6px 22px}
+.memo summary{cursor:pointer;font-weight:700;font-size:17px;padding:12px 0}
+.memo-p{font-weight:400;font-size:12px;color:var(--muted);margin-left:8px}
+.memo-s{font-size:16px;line-height:1.5;margin:0 0 14px}
+.memo-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px 22px;padding-bottom:18px}
+.memo-q{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);margin-bottom:3px}
+.memo-a{line-height:1.5}
+.gg-wide{grid-column:1/-1}
+.gg-h{font-size:13px;font-weight:700;margin:6px 0 10px;padding-top:8px;border-top:1px solid var(--line-strong)}
+.sc-short{font-size:11px;font-weight:700;color:#fff;background:#c62f3a;border-radius:99px;padding:1px 8px;text-transform:none;letter-spacing:0}
+.sc-nc{display:flex;flex-direction:column;align-items:center;gap:2px}
+.sc-t{font-size:11px;font-weight:700;color:var(--c);white-space:nowrap}
+.sc-fl{font-size:11px;font-weight:600;color:var(--muted);text-transform:none;letter-spacing:0;margin-left:auto}
+.sc-n{width:26px;height:26px;border-radius:50%;background:var(--c);color:#fff;font-weight:700;font-size:13px;line-height:26px;text-align:center;margin-top:8px}
+.sc-box{border:1px solid var(--line-strong);border-left:4px solid var(--c);border-radius:8px;padding:8px 10px;min-width:0;background:var(--surface)}
+.sc-h{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:6px;position:relative}
+.sc-h .x{margin-left:auto}
+.sc-text{white-space:pre-line;font-weight:700;line-height:1.35}
+.sc-none{font-weight:400;font-style:italic;color:var(--muted)}
+.sc-sub{display:block;font-size:11px;font-weight:600;color:var(--muted);margin:6px 0 2px}
+.sc-vo{white-space:pre-line;font-style:italic;line-height:1.35}
+.fullscript{display:grid;gap:5px;border:1px solid var(--line-strong);border-radius:8px;padding:10px;background:var(--surface);margin-bottom:8px}
+.ls{display:flex;gap:10px;align-items:baseline;padding:5px 10px;border-radius:6px;background:color-mix(in srgb,var(--c) 16%,transparent);border-left:4px solid var(--c)}
+.ls-n{font-size:11px;font-weight:700;color:var(--c);min-width:12px}
+.ls-t{line-height:1.45}
+.sc-arrow{color:var(--c);font-size:20px;font-weight:700;text-align:center;margin-top:30px}
+.sc-tag{text-transform:none;letter-spacing:0;font-size:11px;padding:1px 8px;border-radius:99px;background:color-mix(in srgb,var(--c) 15%,transparent);color:var(--c)}
+.sc-tag.sc-new{background:#c62f3a;color:#fff}
+.sc-tag.sc-edit{background:var(--sunk,#eee);color:var(--muted)}
+.sc-vis-t{font-size:14px;margin-bottom:6px}
+.sc .media .mi video{max-height:260px}
+.row .media,.sc .media{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.row .mi video,.row .mi img,.sc .mi video{max-height:190px}
+.row .mi figcaption,.sc .mi figcaption{font-size:11px}
+.sc-sel{width:auto;padding:2px 6px;font-size:12px;text-transform:none}
+@media (max-width:640px){.sc{grid-template-columns:24px minmax(0,1fr)}.sc-arrow{grid-column:2;margin:0;transform:rotate(90deg);width:20px}.sc-r{grid-column:2}}
+.mi > .x{position:absolute;top:4px;right:4px;z-index:1;background:var(--surface)}
+.lk{display:grid;gap:2px;text-decoration:none;border:1px solid var(--line);border-radius:var(--r);padding:10px 12px;background:var(--sunk)}
+.lk:hover{border-color:var(--accent)}
+.lk-host{font-size:12px;color:var(--muted)}
+.lk-name{color:var(--accent);font-weight:500;overflow-wrap:anywhere}
+.link-edit{display:grid;gap:8px;padding:10px;padding-right:40px;border:1px dashed var(--line-strong);border-radius:var(--r);position:relative}
+.link-edit > .x{position:absolute;top:4px;right:4px}
+.missing{padding:14px;border:1px dashed var(--line-strong);border-radius:var(--r);color:var(--muted);font-size:14px;text-align:center}
+
+/* Reference tags */
+.ref{--c:var(--insp);--c-soft:var(--insp-soft);border-top-color:var(--c)}
+.ref.imitation{--c:var(--imit);--c-soft:var(--imit-soft)}
+.ref.iteration{--c:var(--iter);--c-soft:var(--iter-soft)}
+.rtag{display:inline-block;background:var(--c-soft);color:var(--c);padding:3px 10px;border-radius:2px;font:700 13px/1.4 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
+.rhint{font-size:13px;color:var(--muted);text-align:center;margin-top:-6px}
+
+.foot{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
+.loading{padding:60px 0;text-align:center;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<script type="application/json" id="export-data">{"client": "Guard Blinds", "status": "Draft", "adType": "Video ad", "sizes": ["9x16"], "due": "", "linksTo": {"kind": "link", "url": "https://guardblinds.com/products/guard-total-blackout-blinds", "name": "Guard product page"}, "links": [], "sections": [{"title": "READ FIRST: what this ad is", "media": [], "body": "\u2022 A photoreal AI drama, about 2:20, real-sounding actors speaking to each other. No narrator until Carol's spoken close at the end.\n\u2022 For women 45+ who wake up the second it gets light, have blackout curtains already, and have a partner who sleeps right through it.\n\u2022 The one feeling: \"that's me at first light\", then the relief when her doubting husband walks into the dark room at 8 a.m. and bumps into the dresser.\n\u2022 The proof is always visible: daylight stopping at a sealed edge, never a black screen. Guard is in frame in every win.\n\u2022 1 body + 4 hooks. Ends on Carol's spoken close with the fit promise, then the offer card."}, {"title": "WHAT'S PROVEN (keep exactly)", "media": [], "body": "\u2022 THE HOOK LINE \"POV: Daylight keeps you awake\" (Client #15, our early-waker winner). Group sent to the product page: $44,441 spent, 4.96 ROAS, $75.71 CPA (Parker, read 2026-11-12); $46,091 at 4.83 in the 2026-11-25 pull. Across landing pages the same video ran 2.41-5.03 (Total Darkness o1 $30,780 at 2.41; Listicle V2 $6,792 at 5.03); the product page carried the most spend at 4.96, so this ad goes to the product page too. The whole early-waker lane: $152,199 at 3.56 (top 120 video groups). Keep the words exactly, as Hook 1's held headline.\n\u2022 ITS PROOF MOMENT: bright window, the room hard-cuts to total black by ~0:07 (Client #15: black at 0:07; Viral Post 75M \"I always wake up tired\", $85,911 at 4.13: black at 0:05). Every dark beat here reaches black that fast once the blind moves. The real clips that carry it: Viral Post's own slide-to-black (its 0:03-0:06.9, ad-viralpost-3-6.9s-slide-to-black-clean.mp4) and the panel-edge close-up where the last strip of daylight closes to black (clip-closing-04, 0:00.9-0:02.1).\n\u2022 THE FIT BODY (the account's biggest angle): the measuring fear owned, then answered. BATCH#65 V2 \"I had the same worry honestly, like what if I measure wrong or my windows are weird?\" ($59,152 at 3.81). Keep V2's one extra beat, the only thing it has that V1 doesn't, and the version that converted better (CVR 1.05% vs 0.79%): the person answering shares the worry first. Carol voices the fear in beat 7; Renee answers \"I had the same worry, honestly\", then the free remake.\n\u2022 THE BURIED PROOF LINE, moved to the climax: \"This is noon and I can't see my hand.\" (CRID0006) and \"7 a.m. in summer, I walk in and I genuinely can't see my hand in front of my face.\" (CRID0112-V4). Here the skeptic shows it without saying it (Night Shift Nurse Drama 2 already uses the line): Dan lifts his hand in the dark, sees nothing, and walks into the dresser.\n\u2022 THE EDGE MECHANISM: the edge-leak static CRID0121 ($26k, 3.18) is the edge-leak skeptic lane that reached $25k. Keep the image: the light comes in around the edges, not through the curtain.\n\u2022 THE DRAMA SKELETON: Primal Queen's two dramas (rank 5 of 2,552 and 40 of 3,031 in their account), 12 beats: cold open, the cost from someone close, failed fixes, the dismissive \"fix\", stakes, the friend who's been there, mechanism + doubt, the easy form, mini timeline, the hostile witness, payoff, spoken close."}, {"title": "WHAT'S NEW (the test)", "media": [], "body": "\u2022 THE GAP CELL (acquisition-engine page, panel 04B, bet #5): Early waker \u00d7 fit and Early waker \u00d7 offer have never run. The avatar is validated (Early waker \u00d7 pitch-black demo, $148k at 3.5), the fit angle is validated ($906k at 3.1) and the offer is validated ($399k at 4.7). New here: the drama format (only tested once at Guard) and the fit answer reaching this avatar.\n\u2022 THE FORMAT ON THIS PERSON: the early-waker hook has only ever run as an 11 s music-and-text demo. This is the first time it gets a story, a skeptic and the fit answer. It's also Guard's second photoreal drama, so with D1 it gives the format a real read.\n\u2022 THE STORY-A FIXES: the nurse drama drew new visitors but few buyers. This one adds a skeptic who doubts it works (Dan), the edge mechanism said 5 times in 3 voices (Carol, Renee, Dan; last by Carol), Guard in frame in every win, 15-20 cuts a minute, and a direct spoken close (Guard is a considered buy).\n\u2022 HOOKS: H1 is the proven line on our new world; H2 opens on the payoff (the skeptic walks into the dresser in the dark); H3 on the failed fix (pinning curtains to the wall); H4 is a self-test the viewer can do tomorrow morning.\n\u2022 What we'll learn: does a drama carry the early-waker hook past 3.5, and which opening (proven line, payoff, failed fix, self-test) pulls new customers."}, {"title": "HOW IT'S MADE", "media": [], "body": "\u2022 PEOPLE AND ROOMS: AI on Guard's own Higgsfield account only (never Kie or fal), through /drama-winner: one character sheet per actor, empty room plates, a floor plan signed off first, then directing-sheet takes on Seedance 2.5 reference mode at 720p (7 credits a second; quote before any spend). One pilot take first.\n\u2022 THE BLIND: every close-up (the panel sliding shut, the sealed edge, the install) is real Guard footage cut in. The real clips (all in the briefs app's media folder; originals in guard-blinds/assets/): the panel-edge close-up where the last strip of daylight closes to black (clip-closing-04, use 0:00.9-0:02.1 only, a bare forearm, no face); the frame pressed into a recess (clip-frame-into-window, 0:00-0:03, back to camera); the panel mounted into the frame (clip-mounting-panel-to-window-frame, back to camera); a room going black in one move (clip-closing-01, close only; optional US-looking alternative of the same quality: clip-closing-09-sourced-from-toddler-mum-ad-full-black.mp4, a white-trim US bedroom, also in the media folder); Viral Post's slide-to-black (ad-viralpost-3-6.9s, close only). The people in these clips aren't our cast: use them only where the beat says, never a frame that shows their face next to our actors. European and Australian rooms in these clips are fine: they're the clips that ran in winners (Josh, 2026-12-08).\n\u2022 THE EDGE PROOF (Josh, 2026-12-08: no new filming): the sealed edge is shown by new AI scenes on Guard's Higgsfield, the blind drawn from the named real product photo. CRID0310's test is the STRIPE TEST: one locked bedroom frame shot twice, first with the curtains (a gold stripe of first light down the wall beside the window and across Carol's face), then on Night 1 with Guard (the same wall and face clean). Specs on beats 2 and 8. The real 1 s close-up (clip-closing-04) stays only as a supporting insert in beat 6 and the close. Not a flashlight, not a light run along the frame (Night Shift Nurse Drama 2's device), and not CRID0311's outdoor test.\n\u2022 WINDOWS (Josh, 2026-12-08, final): Guard fits any window with four corners, square, rectangle or anything in between, but not round windows. Every window in an AI shot is four-cornered: no arches, circles, ovals or half-moon tops. Wides where the blind is in frame: Higgsfield makes the blind into the picture from the real product photo (see \"HOW TO MAKE THE BLIND SHOTS\"), and every result is checked against the real photos before it's kept. One method for every blind shot, no pasting. AI never draws the blind from a text prompt. Build the bedroom window as an inside-mount recess with white trim; the real cut-ins are tight on the panel edge, so the window type in them doesn't show.\n\u2022 THE HOUSE: a sunny two-story suburban American house, east-facing bedroom (window on the LEFT wall as you face the bed), cream walls, a quilt. Kitchen bright and lived-in. Light is the story: gold first light leaking round the curtain, never gloomy.\n\u2022 SIDES: Carol always LEFT, Dan always RIGHT, in every two-shot, in bed and in every hook.\n\u2022 THE CLOCK: no wake time, sunrise time or hours of sleep said or shown, and no clock readout in any shot. First light is shown by the light itself, never a time; the ad runs evergreen (Josh, 2026-12-07). Evening times in dialogue (Gail's \"not even nine\", Dan's \"past eight-thirty\") are about her bedtime, not a result, and stay. Night 5: the cut to the house in full sun shows it's well after sunrise.\n\u2022 SOUND: native dialogue from each clip, room tone, birds outside at first light. A soft piano bed under the close only. No music under the dialogue scenes except the party.\n\u2022 RHYTHM: ~48 shots in ~2:20 (about 21 a minute). Hard cuts; no transitions except the NIGHT 1 / NIGHT 5 cards.\n\u2022 DON'T: no black screen as proof, no light at a Guard edge, no close-ups tighter than waist-up, no health or noise talk, no hospital or night-shift anything, no phone flashlight on the blind, no \"it was never you\" line (all in Night Shift Nurse Drama 2)."}, {"title": "Cast", "media": [], "body": "CAROL, 52 (hero, LEFT). Shoulder-length light-brown bob going gray at the temples, reading glasses pushed up on her head, soft oatmeal cardigan over a nightshirt, a little tired round the eyes but quick and funny. Voice: American woman in her early fifties from Ohio, warm, dry, a little husky in the morning.\nDAN, 56 (her husband, the skeptic, RIGHT). Gray stubble, faded ball cap, flannel shirt, reading the news on his phone. Sleeps through anything. Voice: American man in his mid-fifties from Indiana, easygoing, teasing, never mean.\nRENEE, 59 (her walking buddy, the one who's been there). Silver pixie cut, bright teal windbreaker, white sneakers, travel mug. Bouncy and rested. Voice: American woman about sixty from Michigan, bright, fast, blunt.\nGAIL, 55 (their friend, the witness at both parties). Red reading glasses on a chain, wine glass. Voice: American woman in her mid-fifties, loud laugh, affectionate."}, {"title": "The real Guard blind (use these as image references)", "media": [{"kind": "image", "name": "guard2-state-1-open.jpg", "drive": "104-tDU1HSClKdXLRYZQ2eX4zZ1ktPu8n"}, {"kind": "image", "name": "guard2-state-2-halfway-mirrored.jpg", "drive": "1myC66XdHths8SCfm-jdGbMqKA-VhwBLd"}, {"kind": "image", "name": "guard2-state-3-closed.jpg", "drive": "1fvuV_lRsKmtcbca23E4ZUCI89_JayVCY"}, {"kind": "image", "name": "guard2-metal-logo-bottom-left-corner.jpg", "drive": "1220C7vnzQ_asitFxddol-1_xcjCQ18i5"}, {"kind": "image", "name": "guard2-mechanism-half-open-hands-on-panel-edge.jpg", "drive": "1T5kj4M2kV2iCREkyBk_RzMfJq2o-ZChl"}], "body": "Use these whenever the blind is in frame. The slim frame sits INSIDE the window recess; the pleated panel slides sideways inside it, pushed by a palm on its front edge; the GUARD plate stays fixed bottom-left. Closed = black room, no light anywhere round the frame. Open = panel stacked to one side."}, {"title": "HOW TO MAKE THE BLIND SHOTS", "media": [], "body": "One method for every shot with the blind in it: Higgsfield makes the blind into the picture, copying it from Guard's real product photo. Never paste a photo of the blind on top of a picture: a pasted blind doesn't pick up the room's light and always looks fake. Never type the blind in words alone, because it comes out the wrong shape.\n\n1. Log in to Higgsfield with Guard's account (accounts@guardblinds.com). Never use any other account.\n2. Start from the approved picture of the shot, the same camera as the scene: a frame from the approved take, or the approved room picture. For a BEFORE/AFTER test, start from the approved BEFORE picture, so the AFTER keeps exactly the same framing.\n3. Image \u2192 Nano Banana Pro. Upload two pictures: the shot picture first, then the product photo listed for the shot below (save it from \"The real Guard blind\" section above). Paste PROMPT A, fill in the [blanks], set 9:16 and 2K, and press Generate (4 pictures).\n4. Keep a picture only if: the slim matte-black frame sits INSIDE the window opening and touches all four sides; the panel is plain charcoal with fine pleats; the window has four straight corners; and when it's closed, there is no bright line anywhere round the frame (top, bottom, sides, corners, sill). Reject: a frame hanging over the wall, a window with no blind, a shiny or metal-looking frame, any light leaking round a closed blind, or a round or arched window. Zoom in on all four edges before you keep it.\n5. Video \u2192 Seedance 2.5, 720p, 9:16. Put the kept picture in Start frame. For the shot where the panel moves, also put the closed picture in End frame. Paste PROMPT B, fill in the [blanks], set the length from the shot list, and press Generate.\n6. Check the last frame with the same rules as step 4. If a shot fails twice, stop and send both tries to Josh. Don't keep re-rolling.\n\nPROMPT A (the picture):\nEdit the first image. Keep everything else exactly the same: the room, the people, their clothes, the light and the camera angle. Only change the window: put the exact blind from the second image inside the window opening, with the panel [CLOSED / HALF OPEN / OPEN]. The blind is a slim, flat, matte-black frame that sits inside the window opening and touches all four sides, holding a soft, finely pleated charcoal panel. The window has four straight corners. [WHAT THIS SHOT MUST SHOW]. When the panel is closed, there is no daylight anywhere around the frame: the frame and panel are one non-reflective matte black on all four sides, and the wall next to it sits in the same shadow. Light from [the hall door / a lamp] is fine.\n\nPROMPT B (the clip):\n[CAMERA MOVE]. [WHAT THE PEOPLE DO]. The blind stays exactly as it is: same shape, same place, no new light around its edges. Nothing new appears in the room. Real phone-camera look, natural light.\n\nWHICH PHOTO FOR WHICH SHOT (CRID0310):\n\u2022 Beat 8, 10 p.m. wide, panel closed \u2192 guard2-state-3-closed.jpg\n\u2022 Beat 8, the house from outside in full sun, the bedroom window a dark four-cornered rectangle \u2192 guard2-state-3-closed.jpg\n\u2022 Beat 8, STRIPE TEST AFTER: start from beat 2's approved STRIPE TEST BEFORE picture \u2192 guard2-state-3-closed.jpg. Must show: the curtains, clips and towel gone; the wall, quilt and Carol's face clean, with no gold stripe. PROMPT B: \"Locked off for 1.5 seconds, then a slow push toward the window's right edge. Carol opens her eyes.\" 4-5 s.\n\u2022 Beat 9, Night 5, Carol asleep, the frame in the window \u2192 guard2-state-3-closed.jpg\n\u2022 Beat 10, Dan feeling his way to the window, and the wide from the bed \u2192 guard2-state-3-closed.jpg\n\u2022 Beat 12, the frame in her window, open, the room bright \u2192 guard2-state-1-open.jpg"}], "voiceover": [{"name": "Character voices (no narrator)", "voice": "Native dialogue generated with each take (Seedance 2.5 reference mode, voice line first in every directing sheet).", "note": "One fixed voice per character for every take: Carol (Ohio, early fifties, warm, dry, husky in the morning), Dan (Indiana, mid-fifties, easygoing, teasing), Renee (Michigan, about sixty, bright, fast), Gail (mid-fifties, loud laugh). Conversational pace with a breath between lines. Carol's close is the only direct-to-camera read: slower, like telling a friend.", "media": []}], "references": [{"tag": "iteration", "title": "Client #15 \u00b7 \"POV: Daylight keeps you awake\" (11 s, PDP group $44,441, 4.96 ROAS)", "note": "Our hook line, word for word, for H1's held headline, and its pace: bright window to black by 0:07. Copy the line and the speed to black. Don't copy the format (music + text demo) or its 30%-off card; the offer comes from the live sale.", "media": [{"kind": "video", "name": "ref-client15-daylight-keeps-you-awake.mp4", "src": "https://auth.heyparker.ai/storage/v1/object/public/internal-facebook-ads/37df7534-b997-4897-af42-54b1a314b688/a63a558e10805afe28679a75bb73dfc187266af99159d730f7febd61e27100a9.mp4"}]}, {"tag": "iteration", "title": "BATCH#65 V2 \u00b7 \"I'm not confident these will fit my windows\" (33 s, $59,152, 3.81 ROAS)", "note": "The fit body. Copy the move: the fear is owned (\"what if I measure wrong\"), then answered with the free remake. Don't copy the \"100% blackout, sound blocking, and better insulation\" line: that's where viewers left (worst drop, 50 to 75%).", "media": [{"kind": "video", "name": "ref-batch-65-comment-overlay.mp4", "drive": "1Gzz0Jx9c03UdrN4Rsav4P0aMb2h14p5t"}]}, {"tag": "iteration", "title": "Viral Post 75M \u00b7 \"I always wake up tired\" (11 s, $85,911, 4.13 ROAS)", "note": "How fast the room should go black once the panel moves (0:04-0:05), and the reverse to light. Use as the timing reference for every real-footage close; its 0:03-0:06.9 slide-to-black (ad-viralpost-3-6.9s-slide-to-black-clean.mp4) is also one of the shots under Carol's close.", "media": [{"kind": "video", "name": "ref-viral-post-wake-up-tired.mp4", "drive": "1jR-QZBbh926xKlYYaeg81TsMWMpj6Wax"}, {"kind": "video", "name": "ad-viralpost-3-6.9s-slide-to-black-clean.mp4", "drive": "1kC1fHIox0fqeLifAB6CwnieDbDvn08he"}]}, {"tag": "structure", "title": "Primal Queen dramas (\"the dress\" / \"the anniversary suite\"), 12-beat skeleton", "note": "Copy the order of beats and where things land: mechanism ~halfway, the friend who's been there, the hostile witness, a spoken close with offer + guarantee. Don't copy any line, the cheating/divorce engine or the length (5+ min). Table: guard-blinds/briefs/icp-video-bets-2026-12-07/top-brand-script-structures.md \u00a7 F3. Our timing: the mechanism lands at ~35-38% and the brand at ~45%, earlier than F3 (~49% and 62-70%); our drama-library winners name the brand at ~47%, so the earlier brand is deliberate for a shorter ad.", "media": []}, {"tag": "structure", "title": "Our drama library: the ten patterns (6 winning dramas)", "note": "13-22 cuts a minute; the skeptic who doubts it works; mechanism as one image said 3+ times in 2+ voices; product visible in every win; a spoken direct close for a considered buy. shared/drama-ad-library/patterns.md.", "media": []}, {"tag": "proof", "title": "Buyer words this script is built from", "note": "\"\u2026No longer getting woke up at 4:30am with the morning light.\" (5\u2605 review, Bonnie Clement, 2026-05-27, review ID d40bec31) \u00b7 \"was able to sleep in past 6am without having the daylight waking me up, my wife loves them.\" (review, Tim Lenneman) \u00b7 \"\u2026OMG, yes we're at my son's house visiting and the light streams through the window at 5:30 in the morning and I can't go back to sleep.\" (comment, Batch #200 Lex V1: where \"up the second it gets light\" comes from) \u00b7 \"\u2026Blackout curtains need 2-3 pairs.\" (comment, Cooli V5) \u00b7 \"\u2026Tired of pinning our curtains to the wall\" (comment, Batch #200 Lex V3) \u00b7 \"\u2026I've bought black out drapes 3 times and it still not dark enough to sleep .\" (comment, Ad 2) \u00b7 Dan's belief: \"\u2026Black out curtains absolutely  work to keep out sunlight.\" (ad comment, 2026-07-05, Batch #199 Lex, comment ID 4cd3739c; the double space is the commenter's) \u00b7 \"\u2026My husband was doubtful but is thrilled with them.\" (review, Julia L, 2026-04-25). \"\u2026\" marks one complete sentence lifted from a longer comment or review. Sources: guard-blinds/research/avatar-winners-2026-11-12/03-avatar-voc.md, 00-summary.md; Parker receipts in guard-blinds/briefs/icp-video-bets-2026-12-07/sources/drama-quote-receipts.md.", "media": []}], "cta": {"copy": "GUARD\nGET UP TO 58% OFF\nWrong size? We remake it free.\n30-Night Home Trial", "visual": "Black end card, ~2 s, after Carol's last line: the GUARD wordmark, the live offer in Offer Orange, the fit line and the trial small underneath. Piano carries over it.", "notes": "Spoken close (beat 12) carries the fit promise and the trial; the card carries the number. Check the live offer on guardblinds.com on launch day: \"up to 58% off\" is the evergreen multi-window wording; if the ad goes to the product page and only the sitewide rate is live, use that rate instead. Never show 35% and 58% together. \"There's a sale on right now\" in the spoken close must be true on launch day; if no sale is live, the line becomes \"Try it for thirty nights.\" and the card drops the % line. Send to the product page (Client #15: 4.96 on the product page vs 2.41 on another page).", "media": []}, "guidelines": "\u2022 Windows: four-cornered in every AI shot (square, rectangle or in between); never round or arched (Josh, 2026-12-08).\n\u2022 US only: US spelling, $, US homes and streets. No snow, no leaves, nothing that dates the season outside (see the clock note).\n\u2022 Claims, exactly as written and no more: pitch black / can't see your hand; \"blocks a hundred percent of the light\" is said once, in the close, after the room has already gone dark on screen; no drilling, up in 5 minutes (never \"about\" or \"like\"); made to your window measurements; seals all four sides; fit promise on screen \"Wrong size? We remake it free.\", spoken as one thought (\"if you get the size wrong, they remake it free\"), no time window; 30 nights to try it; 4.9 from 1,219 reviews (on screen during the spoken close, nowhere else).\n\u2022 No clock readouts or wake times shown as a result; no sound in a sleep scene that implies the blind blocks noise.\n\u2022 Never: perfect sleep, soundproof, noise, cooler room, health claims. Nobody says they're healthier; other people notice.\n\u2022 The proof is never a black screen. Every dark shot carries something lit: the hall light stopping at the door, the stripe test (the same frame with and without the stripe of first light), or a cut to the same window from outside in full sun.\n\u2022 Whenever the blind is shut: full black inside, no light round the frame. Never a Guard with a bright line at its edge.\n\u2022 Guard is in frame in every win (every 'after' morning shows the frame in the window).\n\u2022 AI never draws a Guard blind on its own: every close-up of the blind (sliding shut, the edge, the install) is real Guard footage cut in. Wides and the proof scenes: made by Higgsfield from the real product photo, following \"HOW TO MAKE THE BLIND SHOTS\", and checked against the real photos before they're kept. Never paste the blind on. Never a blind drawn from a text prompt.\n\u2022 Framing medium or wider, waist-up at the tightest, with headroom (keeps faces out of the caption and UI zones). The couple keep the same screen side in every shot and every hook.\n\u2022 Pace: 15-20 cuts a minute (one shot every 3-4 s). Dialogue at a natural pace, a breath between lines. No line is sped up and no clip is slowed.\n\u2022 Captions only after picture lock (review cuts go out clean). Then: Guard drama style, dialogue captions in one fixed spot inside the centre square (y 420-1500 on 1080x1920). Hook headline held from frame 1 to the cut, low in the upper third.\n\u2022 Deliverables: 1 body + each hook, 1080x1920, named by hook (\"CRIDxxxx - H1 \u003cname>\" etc.), plus a clean (no caption) version of each.", "order": 106, "updated": "2026-12-07T15:54:40+00:00", "id": "gb-bet06-d2-daylight-keeps-you-awake-drama", "title": "CRID0310 \u00b7 Daylight keeps her awake \u00b7 women 45+ (drama)", "batch": "Do-now batch, Dec 7 (script written)", "format": "Photoreal AI drama \u00b7 spoken dialogue, no narrator until the close \u00b7 /drama-winner on Guard's Higgsfield account, 720p, Seedance 2.5 reference mode \u00b7 real Guard footage for every blind close-up", "length": "~2:20 body + 5-6 s hook (the 12-beat skeleton plus a 25-30 s spoken close doesn't fit 90 s; the shortest drama winners in our library run 1:38-1:40)", "concept": "Carol, 52, is up the second it gets light, every morning. Her husband Dan says thicker curtains will fix it. Her walking buddy shows her the light comes in around the edges, she gets Guard, and the morning Dan sneaks in for his glasses, he walks straight into the dresser.", "angle": "It's not your sleep, it's the light getting in around the edges. Guard is made to your window and seals all four sides, so the room stays dark after sunrise.", "audience": "Women 45+ woken by first light, with blackout curtains that didn't fix it, and a partner who sleeps through it.", "notes": "Story-A fixes from the nurse drama, all in: a skeptic who doubts it works (Dan, \"thicker curtains\"), the edge mechanism said 5 times in 3 voices (Carol, Renee, Dan; last by Carol), visible proof (the stripe test: the same bedroom frame with a gold stripe of first light, then with Guard and none; hall light stopping at the door; the same window from outside in full sun; never a black screen), Guard in frame in every win, 15-20 cuts a minute, a 30 s spoken close with the fit promise. No overlap with Night Shift Nurse Drama 2 (no hospital, no night shift, no 'just close your eyes', no car, no phone flashlight on the blind, no 'it was never you' line). Runs evergreen (Josh, 2026-12-07). The script never says a time out loud and no clock readout is shown; first light is shown by the light itself. 90 s cutdown if wanted: drop beats 2 and 5 and trim the close to the fit line + offer (~1:35).", "hooks": [{"onScreen": "POV: Daylight keeps you awake", "vo": "DAN (from the bed, eyes shut): Babe. It's barely light out.\nCAROL (at the window, not turning around): Tell that to the sun.", "visual": "H1 \u00b7 THE PROVEN LINE, OUR WORLD\nFrame 0: first light, the bedroom. Carol stands at the window (LEFT) in her nightshirt, holding the two curtain edges together with both hands. A bright gold blade of daylight still slices down the gap and round both sides, across her face. Dan is a lump under the quilt (RIGHT). Medium-wide from the foot of the bed. 2 shots: the wide, then Carol from the side, squinting into the line of light.", "notes": "Client #15's words exactly (4.96 to the product page). Itch: why can't she stop it? Stakes in the visual (the blade of light on her face). Promise + loop. Targeted. Taxonomy: POV hook. Bridge: escalate the problem (beat 1: what first light costs her by evening). Hard cut to beat 1 (the 8:40 p.m. couch).", "media": [{"kind": "video", "name": "ref-client15-daylight-keeps-you-awake.mp4", "src": "https://auth.heyparker.ai/storage/v1/object/public/internal-facebook-ads/37df7534-b997-4897-af42-54b1a314b688/a63a558e10805afe28679a75bb73dfc187266af99159d730f7febd61e27100a9.mp4"}], "secs": "5"}, {"onScreen": "He said thicker curtains would fix it.", "vo": "DAN (in the dark, a thud): Ow. How is it this dark? It's sunny out.\nCAROL (unseen, from the bed): Thicker curtains, huh?", "visual": "H2 \u00b7 THE PAYOFF FIRST (the skeptic proved wrong)\nFrame 0: the bright upstairs hall in full morning sun, Dan (RIGHT of the door) easing the bedroom door open to grab his glasses. The hall light spills in and stops dead a few feet into a pitch-black room as the door swings shut behind him. Medium shot, lit only by the strip of hall light under the door: he lifts his hand in front of his face, sees nothing, takes a step and bangs his hip on the dresser. Then a hard cut to a card: EARLIER.", "notes": "Opens on the impossible result seen by the skeptic (patterns.md #2, the Metabolae move). Itch: how is it that dark in daylight, and what was he wrong about? Loop. Broad enough for anyone with a partner. Taxonomy: reaction/storytelling. A new take of the beat-9 moment from the hall side (not the beat-9 clip). Bridge: card EARLIER, then beat 1.", "media": [], "secs": "6"}, {"onScreen": "Blackout curtains. Clips. A mask.\nStill up at first light.", "vo": "DAN (from bed, one eye open): You're pinning it to the wall now?\nCAROL (on the step stool, clip in her teeth): If I have to.", "visual": "H3 \u00b7 THE FAILED FIX IN ACTION\nFrame 0: Carol on a step stool at the window (LEFT) at first light, clipping the edge of her blackout curtain flat to the wall with a big black binder clip. The moment she lets go, a fresh line of daylight squeezes out round the side. Dan (RIGHT) watches from the bed. 2 shots: the wide (AI, curtains only, no Guard), then the light squeezing past the curtain edge: real failed-fix footage, clip-curtain-edge-thin-light-leak.mp4, 0:00-0:02 (a hand at a curtain edge with the line of light; source guard-blinds/assets/failed-solutions-reference/).", "notes": "From buyer words: \"Tired of pinning our curtains to the wall\", \"Blackout curtains need 2-3 pairs.\" Itch: why is there still light? Starts in the action. Targeted (anyone who's tried curtains). Taxonomy: storytelling + failed-alternative. Bridge: escalate the problem. Hard cut to beat 1 (the 8:40 p.m. couch).", "media": [{"kind": "video", "name": "clip-curtain-edge-thin-light-leak.mp4", "drive": "1Jemaau8U6SsTC8g8rIwLD7yRHCgWH2rS"}], "secs": "6"}, {"onScreen": "If you wake up before your alarm,\nlook at the edges of your curtains.", "vo": "(No dialogue. Dan snoring softly. Birds outside.)", "visual": "H4 \u00b7 THE SELF-TEST\nFrame 0: Carol lying awake on her back (LEFT), eyes open, glasses off, Dan asleep beside her (RIGHT). Slow push from the foot of the bed toward the window: a thin bright line of daylight runs round the curtain edges and across the top. Hold 1 s on the line. Then cut to the real failed-fix clip clip-curtain-edge-thin-light-leak.mp4 (0:00-0:02): a hand points at the line of light at a curtain edge, which is the self-test the headline asks for.", "notes": "A did-you-know the viewer can test tomorrow (patterns.md: Menerals' self-test). Works fully sound-off. Itch: what will I see, and does it matter? Loop. Targeted. Taxonomy: educational / how-do-I-know-if. Bridge: escalate the problem. Hard cut to beat 1 (the 8:40 p.m. couch).", "media": [{"kind": "video", "name": "clip-curtain-edge-thin-light-leak.mp4", "drive": "1Jemaau8U6SsTC8g8rIwLD7yRHCgWH2rS"}], "secs": "5"}], "holds": [{"script": "", "onScreen": "", "visual": "", "notes": "Read top to bottom: that's the script. Each hook plays first, then beat 1. Mechanism first at ~38%, brand first spoken at ~46% (\"Guard.\" in beat 6), offer at ~96%. Shots marked CUT-IN are real footage (clips attached, with the part to use); everything else is new AI on Guard's Higgsfield, with the real product photo as the reference wherever the blind is in frame.", "media": [], "beats": [{"text": "", "vo": "GAIL (on the couch, laughing): Carol? Honey, it's not even nine.\nDAN (to Gail): She's up with the birds. Every day.\nCAROL (jolting upright, glass tilting): No, I'm listening.", "visual": "SHOWS: What first light costs her: she's done by evening, in front of friends.\nTHE SHOT: Their living room, 8:40 p.m., lamps on, two friends over, wine glasses. 3 shots: Carol asleep upright on the couch (LEFT), wine glass tipping in her hand \u00b7 Gail across the coffee table, laughing, nudging her \u00b7 Dan (RIGHT) with a sheepish grin. Plant: a wall calendar is visible in the kitchen doorway behind Dan.", "shoot": "new", "media": [], "secs": "9"}, {"text": "", "vo": "CAROL (whispering, eyes open): Oh, you've gotta be kidding me. Clips and everything.", "visual": "SHOWS: Every fix she's tried, still leaking at the edges. This is the BEFORE half of the stripe test.\nTHE SHOT: The bedroom at first light. 2 shots.\n\u2460 STRIPE TEST, FRAME A (AI, curtains only, ~3.5 s): camera at the foot of the bed, chest height, slightly right of centre, 24-28 mm look, locked off. The four-cornered window (a rectangle, white trim) is on the LEFT wall in the left third of frame: one blackout curtain, binder clips pinning it to the wall, a rolled towel along the top of the rod. Cool dim room. A hard gold stripe of first light comes out round the curtain's right edge, runs down the cream wall beside the window, crosses the quilt and lies across Carol's open eyes (LEFT side of the bed, sleep mask pushed up on her forehead). Dan (RIGHT) asleep with his mouth open. Hold still; the stripe is the subject. Lock this framing: beat 8 repeats it exactly.\n\u2461 Medium on Carol (AI, ~2.5 s): the stripe across her eyes, she squints and whispers her line.\nThe attached clip (clip-sleeping-face-light-stripe-leak.mp4) is a look reference for the stripe only: it's a different, younger woman, so don't cut it in.", "shoot": "new", "media": [{"kind": "video", "name": "clip-sleeping-face-light-stripe-leak.mp4", "drive": "1fx6jD2pcz6kWSjojNlAJq_ZzS-NXORMo"}], "secs": "6"}, {"text": "", "vo": "DAN (pouring coffee): Just get thicker curtains, babe.\nCAROL: These are the thick ones.\nDAN: Then get thicker ones. I sleep fine in there.\nCAROL: You'd sleep fine on a runway.", "visual": "SHOWS: The skeptic: curtains work, the problem must be her.\nTHE SHOT: The kitchen, bright morning, Carol at the table in her robe (LEFT), Dan at the counter (RIGHT). 4 shots: two-shot \u00b7 Dan pouring, not looking up \u00b7 Carol over her mug, deadpan \u00b7 Dan's grin at the runway line.", "shoot": "new", "media": [], "secs": "10"}, {"text": "", "vo": "DAN (tapping the calendar): My sixtieth's in three months. I want you awake past eight-thirty. For once.\nCAROL: So do I.", "visual": "SHOWS: The stakes: his big night, and she can't stay awake for it.\nTHE SHOT: Same kitchen. Dan at the fridge calendar (RIGHT), a date three pages ahead circled in red marker: \"DAN 60!\" (no month name visible). 2 shots: Dan tapping it, half joking \u00b7 Carol (LEFT), the smile dropping.", "shoot": "new", "media": [], "secs": "7"}, {"text": "", "vo": "RENEE (catching up): Look at you, out before me.\nCAROL: I'm up the second it gets light. Every morning.\nRENEE: That was me. Every summer, for years.\nCAROL: You look so rested. What'd you do?", "visual": "SHOWS: The friend who's been there, with the proof on her face.\nTHE SHOT: A tree-lined suburban sidewalk just after sunrise, long gold light. Carol walking alone with a travel mug, squinting. Renee power-walks up beside her (Renee RIGHT, Carol LEFT), fresh and pink-cheeked. 4 shots: Carol alone \u00b7 Renee arriving \u00b7 walking two-shot \u00b7 Carol studying Renee's face.", "shoot": "new", "media": [], "secs": "11"}, {"text": "", "vo": "RENEE: You've got blackout curtains?\nCAROL: Yep. The expensive ones.\nRENEE: So where's the light coming in?\nCAROL (stops walking): Around the edges.\nRENEE: Right. It's not coming through your curtains. It's coming in around them. Mine's made to fit my window. Sits inside the frame and seals it, all four sides.\nCAROL: What's it called?\nRENEE: Guard.", "visual": "SHOWS: The mechanism, and Carol answering her own doubt.\nTHE SHOT: Still walking. 6 shots: walking two-shot \u00b7 Carol stopping on \"Around the edges\" \u00b7 CUT-IN (real failed-fix footage, as her own window): a hand at a curtain edge, the line of daylight down the side (clip-curtain-edge-thin-light-leak.mp4, 0:00-0:02) \u00b7 Renee explaining with her hands, a frame shape \u00b7 CUT-IN (real Guard footage, as Renee's window): the frame pressed into a recess (clip-frame-into-window.mp4, 0:00-0:03, back to camera), then the panel edge closing and the last strip of daylight going black (clip-closing-04, 0:00.9-0:02.1) \u00b7 Renee: \"Guard.\" over her shoulder as they walk on.", "shoot": "new", "media": [{"kind": "video", "name": "clip-curtain-edge-thin-light-leak.mp4", "drive": "1Jemaau8U6SsTC8g8rIwLD7yRHCgWH2rS"}, {"kind": "video", "name": "clip-frame-into-window.mp4", "drive": "1BEHsjE02GWcaRRUypXOe_v82mZdWiLwa"}, {"kind": "video", "name": "clip-closing-04-edge-track-closeup-full-black.mp4", "drive": "1k7MUZBmHbGL4rGHJ6CZtAYJC11qZCNB6"}], "secs": "18"}, {"text": "", "vo": "CAROL: Dan won't drill into anything. And I'll measure it wrong.\nRENEE: I had the same worry, honestly. No drilling, it's up in five minutes. And if you measure wrong, they remake it free.", "visual": "SHOWS: The two worries killed: holes in the wall, the wrong size.\nTHE SHOT: 3 shots: the two at a crosswalk, Carol worrying (LEFT) \u00b7 CUT-IN (real Guard footage, clip-mounting-panel-to-window-frame.mp4, whole clip, back to camera): the panel going into the frame, no tools \u00b7 Renee, waving it off, already walking.", "shoot": "new", "media": [{"kind": "video", "name": "clip-mounting-panel-to-window-frame.mp4", "drive": "1W71og5cP0VkeeKLKChIz7Tnk8iguG7lc"}], "secs": "11"}, {"text": "NIGHT 1", "vo": "(No dialogue.)", "visual": "SHOWS: The first night it's up, and the first morning after: she wakes from habit and the stripe isn't there. This is the AFTER half of the stripe test, and the ad's main edge proof.\nTHE SHOT: 6 shots. Card NIGHT 1 \u00b7 Bedroom, 10 p.m., lamp on: the Guard frame in the window where the curtains were, panel closed (wide; AI with guard2-state-3-closed.jpg as the reference) \u00b7 Carol clicks off the lamp \u00b7 Next morning, OUTSIDE: the house in full sun, birds, the bedroom window a four-cornered dark rectangle on the sunlit wall (AI, ~1.5 s) \u00b7\nSTRIPE TEST, FRAME A AGAIN (AI, Guard drawn from guard2-state-3-closed.jpg and guard2-metal-logo-bottom-left-corner.jpg, ~4.5 s): exactly beat 2's camera position, lens and framing, same first-light hour. The curtains, clips and towel are gone; the slim matte-black frame sits inside the white-trim recess, the pleated charcoal panel shut. The cream wall beside the window, the quilt and Carol's face are clean: no stripe, no line at any of the four edges. The only light is a soft cool glow from the hall door, open a crack behind camera right, so the room reads as dark, not black. Locked for 1.5 s (so the match with beat 2 registers), then a slow push-in of about 10% toward the window's right edge over 3 s, ending medium-wide on the frame, trim and clean wall. Never closer than medium; no light anywhere round the frame \u00b7\nCarol (LEFT) eyes open in the dim, looks at where the stripe used to be (AI medium, ~2 s) \u00b7 she smiles, rolls over and pulls up the quilt (AI, ~2 s).", "shoot": "new", "media": [{"kind": "image", "name": "guard2-state-3-closed.jpg", "drive": "1fvuV_lRsKmtcbca23E4ZUCI89_JayVCY"}, {"kind": "image", "name": "guard2-metal-logo-bottom-left-corner.jpg", "drive": "1220C7vnzQ_asitFxddol-1_xcjCQ18i5"}], "secs": "11"}, {"text": "NIGHT 5", "vo": "(No dialogue.)", "visual": "SHOWS: The sun is up outside; her room is still night.\nTHE SHOT: 2 shots. Card NIGHT 5 \u00b7 OUTSIDE: the house in full sun \u00b7 Carol fast asleep (LEFT), Dan's side empty, the frame in the window, black, no light at the edges.", "shoot": "new", "media": [], "secs": "3"}, {"text": "", "vo": "DAN (whispering, coming in): Just grabbing my glasses.\n(The door clicks shut. Black. A thud.)\nDAN: Ow. How is it this dark? It's sunny out.\nCAROL (in the dark, sleepy): Thicker curtains, huh?\nDAN: Where's the light getting in? The edges?\nCAROL: Not even the edges.", "visual": "SHOWS: The skeptic is lost in the dark at 8 a.m., and finds the window sealed.\nTHE SHOT: 7 shots. Upstairs hall in full sun, Dan in his socks, squinting without his glasses \u00b7 he eases the bedroom door open: the hall light spills in and stops at the bed, the door swings shut \u00b7 medium on Dan, lit only by the strip of hall light under the door: hand up in front of his face (silent, no line), one step, he bangs his hip on the dresser \u00b7 OUTSIDE: the same window from the yard, sun blazing on the glass \u00b7 Dan, arms out, feels his way to the window and pats the frame, a dark shape in the dark (medium, never closer; AI with guard2-state-3-closed.jpg as the reference) \u00b7 wide from the bed: the window, the frame just visible in the faint hall glow, no light at the seal (AI, same reference) \u00b7 Carol (LEFT), eyes shut, smiling.", "shoot": "new", "media": [{"kind": "image", "name": "guard2-state-3-closed.jpg", "drive": "1fvuV_lRsKmtcbca23E4ZUCI89_JayVCY"}], "secs": "14"}, {"text": "", "vo": "GAIL (by the cake): Look who's still up!\nDAN (dancing): She sleeps in now. I'm the one up first.\nCAROL (laughing, to Dan): Happy birthday, old man.", "visual": "SHOWS: The payoff: his sixtieth, past eleven, and she's the one dancing. A friend says it, not her.\nTHE SHOT: Their backyard at night, string lights, a \"60\" balloon, friends. 3 shots: Carol and Dan dancing (Carol LEFT, Dan RIGHT) \u00b7 Gail at the cake table, glasses on the chain, shouting it \u00b7 the couple, Carol laughing into his shoulder. Music: an upbeat oldie from the party speaker.", "shoot": "new", "media": [], "secs": "8"}, {"text": "4.9 from 1,219 reviews", "vo": "CAROL (to camera, then over the product shots): For years I thought I was just, like, a light sleeper. Nope. It was the light getting in around the edges. Guard's made to fit your window, and it seals all four sides, so it blocks a hundred percent of the light. No drilling, it's up in five minutes, and if you get the size wrong, they remake it free. You get thirty nights to try it, and there's a sale on right now, so tap the link. Before the sun gets you up again tomorrow.", "visual": "SHOWS: The recap, the mechanism in her words, the fit promise, the offer.\nTHE SHOT: 6 shots. Carol at the bedroom window in daylight (LEFT of frame), waist-up, talking to camera like a friend \u00b7 CUT-IN (real Guard footage, clip-closing-01, whole clip): a bright room goes black in one move \u00b7 CUT-IN: the panel-edge close-up, the last strip of daylight closing (clip-closing-04, 0:00.9-0:02.1) \u00b7 CUT-IN: the panel going into the frame, no tools (clip-mounting-panel-to-window-frame) \u00b7 Carol back to camera for the fit line \u00b7 the frame in her window, open, the room bright again (AI with guard2-state-1-open.jpg as the reference). Text \"4.9 from 1,219 reviews\" while she says \"thirty nights\". Soft piano bed.", "shoot": "new", "media": [{"kind": "video", "name": "clip-closing-01-clean-daylight-to-black.mp4", "drive": "1C24kR_Ymv3SruvTNJcboc99n3vlqt7Hw"}, {"kind": "video", "name": "clip-closing-04-edge-track-closeup-full-black.mp4", "drive": "1k7MUZBmHbGL4rGHJ6CZtAYJC11qZCNB6"}, {"kind": "video", "name": "clip-mounting-panel-to-window-frame.mp4", "drive": "1W71og5cP0VkeeKLKChIz7Tnk8iguG7lc"}], "secs": "32"}]}], "crid": "CRID0310"}</script>
+<div id="app"><p class="loading">Loading briefs…</p></div>
+<input type="file" id="file-input" multiple accept=".mp4,.mov,.webm,.mp3,.wav,.m4a,.png,.jpg,.jpeg,.webp,.gif,.pdf" hidden>
+<script>
+(function(){
+  "use strict";
+  var SIZES = [["1x1","1080×1080 (1:1)"],["4x5","1080×1350 (4:5)"],["9x16","1080×1920 (9:16)"],["16x9","1920×1080 (16:9)"]];
+  var TYPES = ["Video ad","Image ad","Carousel ad"];
+  var STATUSES = ["Draft","Ready for edit","In edit","In review","Delivered"];
+  var REFTAGS = {
+    inspiration:"Take the feel: pacing, energy, look. Don't copy it.",
+    imitation:"Rebuild it shot for shot with our product and script.",
+    iteration:"Our own ad. Keep everything except what the notes change."
+  };
+
+  var exportText = (document.getElementById("export-data").textContent || "").trim();
+  var READONLY = !!exportText;
+  var briefs = [], cur = 0, draft = null, busy = false, armDelete = false, isNew = false;
+  var msg = {text:"", kind:""};
+  var memoOpen = true;
+  var app = document.getElementById("app");
+  var fileInput = document.getElementById("file-input");
+  var fileTarget = null;
+
+  function clone(o){ return JSON.parse(JSON.stringify(o)); }
+  function newId(){ return "brief-" + Date.now().toString(36); }
+  function blankBrief(){ return {id:newId(), client:"", batch:"", title:"", status:"Draft", adType:"Video ad", sizes:["9x16"], length:"", due:"",
+    linksTo:{kind:"link",url:"",name:""}, concept:"", angle:"", audience:"", notes:"", references:[],
+    hooks:[{visual:"",onScreen:"",vo:"",notes:"",media:[]}], holds:[{script:"",onScreen:"",visual:"",notes:"",media:[]}],
+    cta:{copy:"",visual:"",notes:"",media:[]}, guidelines:"", voiceover:[], links:[], sections:[]}; }
+  function normalize(b){
+    b.hooks = b.hooks || []; b.holds = b.holds || []; b.cta = b.cta || {};
+    b.references = b.references || []; b.voiceover = b.voiceover || []; b.links = b.links || [];
+    b.sections = b.sections || []; b.sizes = b.sizes || [];
+    b.linksTo = b.linksTo || {kind:"link",url:"",name:""};
+    [b.hooks,b.holds,b.references,b.voiceover,b.sections].forEach(function(a){ a.forEach(function(x){ x.media = x.media || []; }); });
+    b.cta.media = b.cta.media || [];
+    b.holds.forEach(function(h){ (h.beats || []).forEach(function(s){ s.media = s.media || []; }); });
+    return b;
+  }
+  var editing = function(){ return !!draft; };
+  function B(){ return draft || briefs[cur]; }
+  function esc(v){ return String(v == null ? "" : v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function fid(p){ return "f-" + p.replace(/[^a-z0-9]+/gi,"-"); }
+  function getPath(o,p){ return p.split(".").reduce(function(a,k){ return a == null ? a : a[k]; }, o); }
+  function setPath(o,p,v){ var ks = p.split("."), last = ks.pop(); var t = ks.reduce(function(a,k){ return a[k]; }, o); t[last] = v; }
+  function normUrl(u){ u = String(u || "").trim(); if (!u) return ""; if (!/^[a-z]+:/i.test(u)) u = "https://" + u; return /^https?:\/\//i.test(u) ? u : ""; }
+  function host(u){ try { return new URL(normUrl(u)).hostname.replace(/^www\./,""); } catch(e){ return "link"; } }
+  function txt(v){ return esc(v).replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/\n/g,"<br>"); }
+  function plural(n,w){ return n + " " + w + (n === 1 ? "" : "s"); }
+  function briefName(b){ return [b.client, b.title].filter(Boolean).join(" · ") || "Untitled brief"; }
+
+  /* ---------- small builders ---------- */
+  function field(path,label,o){
+    o = o || {};
+    var v = getPath(B(),path) || "";
+    if (!editing()){
+      if (!String(v).trim()) return o.empty ? '<div class="empty">'+esc(o.empty)+'</div>' : "";
+      var lab = label ? '<div class="f-l">'+label+':</div>' : "";
+      return '<div class="f">'+lab+(o.big ? bigText(v) : '<div class="f-v'+(o.center?' center':'')+'">'+txt(v)+'</div>')+'</div>';
+    }
+    return '<label class="f" for="'+fid(path)+'">'+(label?'<span class="f-l">'+label+'</span>':'')+'<textarea class="in'+(o.big?' in-big':'')+'" id="'+fid(path)+'" data-path="'+path+'" rows="'+(o.rows||1)+'" placeholder="'+esc(o.ph||"")+'">'+esc(v)+'</textarea></label>';
+  }
+  // Big field: the first paragraph is the headline; anything after a blank line (e.g. who it targets, format) reads as normal text.
+  function bigText(v){
+    var parts = String(v).split(/\n\s*\n/), head = parts.shift();
+    return '<div class="big">'+txt(head)+'</div>'+(parts.length ? '<div class="big-sub">'+txt(parts.join("\n\n"))+'</div>' : '');
+  }
+  function input(path,label,ph){
+    var v = getPath(B(),path) || "";
+    return '<label class="f" for="'+fid(path)+'">'+(label?'<span class="f-l">'+label+'</span>':'')+'<input class="in" id="'+fid(path)+'" data-path="'+path+'" value="'+esc(v)+'" placeholder="'+esc(ph||"")+'"></label>';
+  }
+  function xBtn(path){ return '<button class="x" data-act="del" data-path="'+path+'" aria-label="Remove" title="Remove">×</button>'; }
+  function tools(path){ return editing() && path ? '<span class="tools">'+xBtn(path)+'</span>' : ""; }
+  function mediaItem(m,p){
+    var ed = editing();
+    if (m.kind === "link"){
+      if (ed) return '<div class="link-edit">'+xBtn(p)+'<input class="in" id="'+fid(p+".url")+'" data-path="'+p+'.url" value="'+esc(m.url||"")+'" placeholder="Paste a link: Drive, Frame.io, Facebook ad, YouTube…"><input class="in" id="'+fid(p+".name")+'" data-path="'+p+'.name" value="'+esc(m.name||"")+'" placeholder="Label (optional)"></div>';
+      var u = normUrl(m.url); if (!u) return "";
+      return '<a class="mi lk" href="'+esc(u)+'" target="_blank" rel="noopener"><span class="lk-host">'+esc(host(u))+'</span><span class="lk-name">'+esc(m.name || u)+'</span></a>';
+    }
+    var el;
+    if (m.drive && !ed){
+      // Clip lives in Google Drive: show its thumbnail, load Drive's player only when clicked.
+      var id = encodeURIComponent(m.drive), view = "https://drive.google.com/file/d/"+id+"/view";
+      var thumb = "https://drive.google.com/thumbnail?id="+id+"&sz=w"+(m.kind === "image" ? 1600 : 800);
+      if (m.kind === "image") el = '<a href="'+view+'" target="_blank" rel="noopener"><img src="'+thumb+'" alt="'+esc(m.name||"")+'" loading="lazy"></a>';
+      else el = '<button class="dv" data-act="dplay" data-id="'+id+'" title="Play"><img src="'+thumb+'" alt="" loading="lazy"><span class="dv-play">▶</span><span class="dv-lab">'+(m.kind === "audio" ? "Play audio" : "Play clip")+'</span></button>';
+      var cap0 = esc(m.name||""), links = '<a class="dl" href="https://drive.google.com/uc?export=download&id='+id+'" target="_blank" rel="noopener">Download</a><a class="dl" href="'+view+'" target="_blank" rel="noopener">Open in Drive</a>';
+      return '<figure class="mi">'+el+'<figcaption>'+cap0+'<span class="dlr">'+links+'</span></figcaption></figure>';
+    }
+    if (m.missing) el = '<div class="missing">'+esc(m.name || "File")+' wasn\'t included. Ask for the file.</div>';
+    else {
+      var s = esc(m.src || "");
+      if (m.kind === "video") el = '<video controls preload="metadata" playsinline src="'+s+'"></video>';
+      else if (m.kind === "audio") el = '<audio controls preload="metadata" src="'+s+'"></audio>';
+      else if (m.kind === "image") el = '<img src="'+s+'" alt="'+esc(m.name||"")+'" loading="lazy">';
+      else el = '<a class="lk" href="'+s+'" target="_blank" rel="noopener"><span class="lk-host">file</span><span class="lk-name">'+esc(m.name||"Open file")+'</span></a>';
+    }
+    var cap = ed ? '<input class="in" id="'+fid(p+".name")+'" data-path="'+p+'.name" value="'+esc(m.name||"")+'" placeholder="Caption">' : esc(m.name||"");
+    var dl = (!ed && !m.missing && m.src) ? '<a class="dl" href="'+esc(m.src)+'" download="'+esc(m.name || "file")+'">Download</a>' : "";
+    return '<figure class="mi">'+(ed ? xBtn(p) : "")+el+(cap && !m.missing ? '<figcaption>'+cap+dl+'</figcaption>' : (dl ? '<figcaption>'+dl+'</figcaption>' : ''))+'</figure>';
+  }
+  function media(path, addLabel){
+    var arr = getPath(B(),path) || [];
+    var h = arr.map(function(m,i){ return mediaItem(m, path+"."+i); }).join("");
+    if (editing()) h += '<div class="add-row"><button class="mini" data-act="file" data-path="'+path+'">'+(addLabel||"Add file")+'</button><button class="mini" data-act="link" data-path="'+path+'">Add link</button></div>';
+    return h ? '<div class="media">'+h+'</div>' : "";
+  }
+  /* Scene-by-scene storyboard inside a hold: on-screen text → the shot, colour-matched per scene. */
+  var SCENE_COLORS = ["#2f7de1","#e0742b","#2e9d6b","#9b59d0","#d64a7a","#c49a1c","#1fa3a3","#7a7f87"];
+  function scenes(h, p){
+    var list = h.beats || [], ed = editing();
+    if (!list.length && !ed) return "";
+    var rows = list.map(function(s,j){
+      var sp = p+".beats."+j, c = SCENE_COLORS[j % SCENE_COLORS.length], isNew = s.shoot === "new";
+      var tx = String(s.text||"").trim(), vo = String(s.vo||"").trim(), lh, left;
+      if (ed){
+        lh = 'Voiceover / text on screen';
+        left = '<label class="sc-sub">Voiceover (captions come from this)</label><textarea class="in" id="'+fid(sp+".vo")+'" data-path="'+sp+'.vo" rows="2" placeholder="Blank = no voiceover">'+esc(s.vo||"")+'</textarea>'
+          + '<label class="sc-sub">Target length (seconds)</label><input class="in" id="'+fid(sp+".secs")+'" data-path="'+sp+'.secs" value="'+esc(s.secs||"")+'" placeholder="e.g. 3.5">'
+          + '<label class="sc-sub">Extra text on screen (not captions)</label><textarea class="in" id="'+fid(sp+".text")+'" data-path="'+sp+'.text" rows="2" placeholder="Blank = none">'+esc(s.text||"")+'</textarea>';
+      } else if (tx && vo){
+        lh = '🎙 Voiceover + extra text';
+        left = '<div class="sc-text">'+esc(s.vo)+'</div><div class="sc-sub">Extra text on screen</div><div class="sc-vo">'+esc(s.text)+'</div>';
+      } else if (vo){
+        lh = '🎙 Voiceover (captioned)'; left = '<div class="sc-text">'+esc(s.vo)+'</div>';
+      } else if (tx){
+        lh = 'Text on screen only'; left = '<div class="sc-text">'+esc(s.text)+'</div>';
+      } else { lh = 'No text, no voiceover'; left = '<div class="sc-text sc-none">Just the shot</div>'; }
+      var tag = ed
+        ? '<select class="in sc-sel" id="'+fid(sp+".shoot")+'" data-path="'+sp+'.shoot">'+[["library","Library clip"],["ad","Cut from our ad"],["original","Original ad, use as is"],["edit","In the edit"],["new","New footage"]].map(function(o){ return '<option value="'+o[0]+'"'+((s.shoot||"library")===o[0]?' selected':'')+'>'+o[1]+'</option>'; }).join("")+'</select>'
+        : '<span class="sc-tag'+(isNew?' sc-new':(s.shoot==="edit"?' sc-edit':''))+'">'+({"new":"New footage","edit":"In the edit","ad":"Cut from our ad"}[s.shoot] || 'Library clip')+'</span>';
+      var vis = ed
+        ? '<textarea class="in" id="'+fid(sp+".visual")+'" data-path="'+sp+'.visual" rows="2" placeholder="What we see">'+esc(s.visual||"")+'</textarea>'
+        : '<div class="sc-vis-t">'+txt(s.visual||"")+'</div>';
+      return '<div class="sc" style="--c:'+c+'">'
+        + '<div class="sc-nc"><div class="sc-n">'+(j+1)+'</div>'+(s.secs ? '<div class="sc-t">~'+esc(s.secs)+' s</div>' : '')+'</div>'
+        + '<div class="sc-box sc-l"><div class="sc-h">'+lh+'</div>'+left+'</div>'
+        + '<div class="sc-arrow" aria-hidden="true">→</div>'
+        + '<div class="sc-box sc-r"><div class="sc-h">'+(s.shoot==="edit" ? 'Made in the edit' : (s.shoot==="original" ? 'Original ad, use as is' : 'Suggested shot'))+' '+(s.shoot==="edit" || s.shoot==="original" ? '' : tag)+(s.footage ? '<span class="sc-fl">footage ~'+esc(s.footage)+' s</span>' : '')+(s.short ? '<span class="sc-short">⚠ add ~'+esc(s.short)+' s more footage</span>' : '')+(ed ? xBtn(sp) : '')+'</div>'+vis+media(sp+".media","Add clip")+'</div>'
+        + '</div>';
+    }).join("");
+    return '<div class="f"><div class="f-l">Scene by scene:</div><div class="scenes">'+rows+'</div>'
+      + (ed ? '<button class="mini" data-act="addbeat" data-path="'+p+'.beats">Add scene</button>' : '') + '</div>';
+  }
+
+  function holdScript(h, p){
+    var lines = (h.beats || []).map(function(s,j){ return {vo:String(s.vo||"").trim(), j:j}; }).filter(function(x){ return x.vo; });
+    if (!lines.length) return field(p+".script","Script",{rows:4,ph:"The body script, line by line"});
+    var plain = lines.map(function(x){ return x.vo; }).join("\n");
+    var rows = lines.map(function(x){ return '<div class="ls" style="--c:'+SCENE_COLORS[x.j % SCENE_COLORS.length]+'"><span class="ls-n">'+(x.j+1)+'</span><span class="ls-t">'+esc(x.vo)+'</span></div>'; }).join("");
+    return '<div class="f"><div class="f-l">Full voiceover script'+(editing() ? ' (edit the lines in the scenes below)' : '')+':</div><div class="fullscript">'+rows+'</div>'
+      + '<button class="mini" data-act="copyscript" data-text="'+esc(plain)+'">Copy script</button></div>';
+  }
+  // GitHub Pages takes ~30-60 s to publish after a share; a link opened before then is a 404.
+  // So hold the link back until the server confirms the new copy is actually being served.
+  function waitLive(b, link){
+    var tries = 0;
+    say("Publishing to the editor site… wait for \"Live\" before opening the link (usually under a minute).", "");
+    (function check(){
+      api("GET", "/api/live?id=" + encodeURIComponent(b.id)).then(function(s){
+        if (s.live){
+          b.siteLink = link; render(); copyText(link);
+          say("Live (link copied): " + link + " · Same link every time you re-share this brief. Paste it in the growth guide's LINK TO BRIEF.", "good");
+        } else if (s.failed){
+          say("The upload to the editor site failed, so the link won't work yet. Try Share with editor again; if it keeps failing, ask Claude to check guard-blinds/brief-site.", "err");
+        } else if (++tries < 36){ setTimeout(check, 5000); }
+        else say("Still not live after 3 minutes: " + link + " · GitHub may be slow. Try the link again in a few minutes, or ask Claude to check the site.", "err");
+      }).catch(function(){ if (++tries < 36) setTimeout(check, 5000); });
+    })();
+  }
+  function copyText(t){
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t);
+    var ta = document.createElement("textarea"); ta.value = t; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); } finally { document.body.removeChild(ta); }
+    return Promise.resolve();
+  }
+
+  function card(title, body, o){
+    o = o || {};
+    if (!editing() && !o.keep && !/\S/.test(body.replace(/<(?!video|img|audio|a )[^>]*>/g,""))) return "";
+    return '<div class="card '+(o.cls||"")+'"><div class="card-h">'+title+(o.tools||"")+'</div>'+body+'</div>';
+  }
+
+  /* ---------- header ---------- */
+  function top(){
+    if (READONLY) return '<div class="top"><span class="badge">Ad brief · read-only</span></div>';
+    var opts = briefs.map(function(b,i){ return '<option value="'+i+'"'+(i===cur?' selected':'')+'>'+esc(briefName(i===cur && draft ? draft : b))+'</option>'; }).join("");
+    var act;
+    if (editing()){
+      act = (isNew ? '' : '<button class="btn btn-danger" data-act="delete"'+(busy?' disabled':'')+'>'+(armDelete?'Click again to delete':'Delete brief')+'</button>')
+        + '<button class="btn" data-act="cancel"'+(busy?' disabled':'')+'>Cancel</button>'
+        + '<button class="btn btn-primary" data-act="save"'+(busy?' disabled':'')+'>'+(busy?'Saving…':'Save')+'</button>';
+    } else {
+      act = '<button class="btn" data-act="new">New brief</button>'
+        + (briefs.length ? '<button class="btn" data-act="dup">Duplicate</button><button class="btn" data-act="edit">Edit</button>'+(B().siteLink ? '<button class="btn" data-act="copylink" title="'+esc(B().siteLink)+'">Copy editor link</button>' : '')+'<button class="btn btn-primary" data-act="share"'+(busy?' disabled':'')+'>'+(busy?'Building…':'Share with editor')+'</button>' : '');
+    }
+    var note = msg.text ? '<span class="note '+(msg.kind||"")+'" role="status">'+esc(msg.text)+'</span>' : "";
+    return '<div class="top"><div class="picker"><label for="pick">Brief</label><select id="pick"'+(editing() || !briefs.length ? ' disabled title="Save or cancel first"' : '')+'>'+opts+'</select></div><div class="actions">'+note+act+'</div></div>';
+  }
+  function titleBlock(){
+    var b = B();
+    if (editing()){
+      return '<div class="title-edit">'
+        + '<textarea class="in in-big" id="f-title" data-path="title" rows="1" placeholder="Brief name, e.g. New dog mistakes" style="text-align:center;font-size:24px">'+esc(b.title||"")+'</textarea>'
+        + '<div class="row2">'+input("client","","Client")+input("batch","","Batch / DCT number")
+        + '<label class="f" for="f-status"><select class="in" id="f-status" data-path="status">'+STATUSES.map(function(x){ return '<option'+(x===b.status?' selected':'')+'>'+x+'</option>'; }).join("")+'</select></label></div>'
+        + input("format","Format","e.g. Organic comment reply · AI voiceover + captions") + '</div>';
+    }
+    var sub = [];
+    if (b.client) sub.push('<span>'+esc(b.client)+'</span>');
+    if (b.batch) sub.push('<span>'+esc(b.batch)+'</span>');
+    if (b.due) sub.push('<span>Due '+esc(b.due)+'</span>');
+    if (b.status) sub.push('<span class="status">'+esc(b.status)+'</span>');
+    return '<div class="title"><h1>'+esc(b.title || "Untitled brief")+'</h1><div class="sub">'+sub.join("")+'</div>'
+      + (b.format ? '<div class="fmt"><span class="fmt-l">Format</span>'+esc(b.format)+'</div>' : '') + '</div>';
+  }
+
+  /* Test memo: Josh only. Never rendered read-only, and the export strips it from the data. */
+  function memoBlock(){
+    if (READONLY) return "";
+    var b = B(), m = b.memo || [];
+    if (!m.length && !editing()) return "";
+    var rows = m.map(function(x,i){
+      var p = "memo."+i;
+      return '<div class="memo-r"><div class="memo-q">'+esc(x.q)+'</div>'
+        + (editing() ? '<textarea class="in" id="'+fid(p+".a")+'" data-path="'+p+'.a" rows="2">'+esc(x.a||"")+'</textarea>' : '<div class="memo-a">'+txt(x.a||"")+'</div>') + '</div>';
+    }).join("");
+    var g = b.growth || {}, GF = [["concept","Ad concept"],["coreAvatar","Core avatar"],["desire","Desire"],["subAvatar","Sub avatar"],["angles","Angles, one per video"],["memo","Breakthrough memo"],["awareness","Awareness level"],["fileType","File type"],["adType","Ad type"]];
+    var grow = GF.filter(function(x){ return editing() || String(g[x[0]]||"").trim(); }).map(function(x){
+      var p = "growth."+x[0];
+      return '<div class="memo-r'+(/angles|memo|subAvatar/.test(x[0]) ? ' gg-wide' : '')+'"><div class="memo-q">'+x[1]+'</div>'
+        + (editing() ? '<textarea class="in" id="'+fid(p)+'" data-path="'+p+'" rows="2">'+esc(g[x[0]]||"")+'</textarea>' : '<div class="memo-a">'+txt(g[x[0]]||"")+'</div>') + '</div>';
+    }).join("");
+    if (editing() && !b.growth) b.growth = {};
+    var growBlock = grow ? '<div class="gg-h">Growth guide (Ad Roadmap row)</div><div class="memo-g">'+grow+'</div><div class="gg-h">Test memo</div>' : '';
+    return '<details class="memo"'+(memoOpen ? ' open' : '')+'><summary>🧭 Test memo <span class="memo-p">only you see this; it is never in the shared copy</span></summary>' + growBlock
+      + (editing() ? '<textarea class="in" id="f-memoSummary" data-path="memoSummary" rows="2" placeholder="One-line summary">'+esc(b.memoSummary||"")+'</textarea>' : (b.memoSummary ? '<p class="memo-s">'+txt(b.memoSummary)+'</p>' : '')) + '<div class="memo-g">'+rows+'</div></details>';
+  }
+
+  /* ---------- zones ---------- */
+  function zoneBrief(){
+    var b = B(), out = '<section class="zone"><div class="zone-h">💡 The brief</div>';
+    out += card("Concept",
+      field("concept","",{big:true,rows:2,ph:"The idea in one or two lines",empty:"No concept yet."})
+      + field("angle","Angle",{rows:1,ph:"The desire or pain this pulls on"})
+      + field("audience","Who it's for",{rows:1,ph:"Avatar, awareness level"})
+      + field("notes","Strategy notes",{rows:3,ph:"Anything the editor should understand about why this ad works"}), {keep:true});
+    var H = b.hooks.length, Hd = Math.max(1, b.holds.length);
+    out += card("Variations needed", '<div class="stack"><span>'+plural(H,"hook")+'</span><span>'+plural(Hd,"hold")+'</span><span>'+plural(H*Hd,"total ad")+'</span></div>', {keep:true});
+    if (editing()){
+      out += card("Deliverables",
+        '<div class="f"><span class="f-l">Type of ad</span><div class="chips">'+TYPES.map(function(t){ return '<button class="chip'+(b.adType===t?' on':'')+'" data-act="type" data-v="'+t+'" aria-pressed="'+(b.adType===t)+'">'+t+'</button>'; }).join("")+'</div></div>'
+        + '<div class="f"><span class="f-l">Sizes</span><div class="chips">'+SIZES.map(function(z){ var on = b.sizes.indexOf(z[0]) > -1; return '<button class="chip'+(on?' on':'')+'" data-act="size" data-v="'+z[0]+'" aria-pressed="'+on+'">'+z[1]+'</button>'; }).join("")+'</div></div>'
+        + '<div class="row2">'+input("length","Length","e.g. 30–45 s")+input("due","Due","e.g. Fri 31 Oct")+'</div>'
+        + '<div class="f"><span class="f-l">Ad links to</span><div class="link-edit" style="padding-right:10px"><input class="in" id="f-linksTo-url" data-path="linksTo.url" value="'+esc(b.linksTo.url||"")+'" placeholder="Landing page URL"><input class="in" id="f-linksTo-name" data-path="linksTo.name" value="'+esc(b.linksTo.name||"")+'" placeholder="Label (optional)"></div></div>');
+    } else {
+      var sizes = SIZES.filter(function(z){ return b.sizes.indexOf(z[0]) > -1; }).map(function(z){ return '<li>'+z[1]+'</li>'; }).join("");
+      out += card("Type of ad", b.adType ? '<ul class="ticks"><li>'+esc(b.adType)+'</li></ul>' : "");
+      out += card("Sizes needed", sizes ? '<ul class="ticks">'+sizes+'</ul>' : "");
+      out += card("Length", b.length ? '<div class="center">'+esc(b.length)+'</div>' : "");
+      out += card("Ad links to", normUrl(b.linksTo.url) ? mediaItem(b.linksTo,"linksTo") : "");
+    }
+    out += b.references.map(function(r,i){
+      var p = "references."+i, tag = REFTAGS[r.tag] ? r.tag : "inspiration";
+      var head = editing()
+        ? '<select class="in" style="width:auto" id="'+fid(p+".tag")+'" data-path="'+p+'.tag" data-rerender="1">'+Object.keys(REFTAGS).map(function(k){ return '<option value="'+k+'"'+(tag===k?' selected':'')+'>'+k.charAt(0).toUpperCase()+k.slice(1)+'</option>'; }).join("")+'</select>'
+        : '<span class="rtag">'+tag+'</span>';
+      return '<div class="card ref '+tag+'"><div class="card-h">'+head+tools(p)+'</div>'
+        + '<div class="rhint">'+esc(REFTAGS[tag])+'</div>'
+        + (editing() ? input(p+".title","Title","e.g. The winner we're iterating on") : (r.title ? '<div class="center" style="font-weight:600">'+esc(r.title)+'</div>' : ""))
+        + media(p+".media","Add video")
+        + field(p+".note","What to take from it",{rows:2,ph:"Which part matters: the hook, the pacing, the captions…"})
+        + '</div>';
+    }).join("");
+    if (editing()) out += '<button class="mini" data-act="add" data-v="references">Add reference ad</button>';
+    return out + '</section>';
+  }
+
+  function zoneStructure(){
+    var b = B(), out = '<section class="zone"><div class="zone-h">🏗️ Ad structure</div>';
+    var n = Math.max(1, b.hooks.length);
+    var hooks = b.hooks.map(function(h,i){
+      var p = "hooks."+i;
+      var screen = editing()
+        ? field(p+".onScreen","Text on screen",{rows:2,ph:"Type it the way it should sit on screen. Press Enter where each line breaks."}) + frame(h.onScreen, p+".onScreen")
+        : (h.onScreen ? '<div class="f"><div class="f-l">Text on screen:</div>'+frame(h.onScreen)+'</div>' : "");
+      return '<div class="card"><div class="card-h">🪝 Hook '+(i+1)+(h.secs ? ' <span class="sc-fl">~'+esc(h.secs)+' s</span>' : '')+tools(p)+'</div>'
+        + '<div class="hv">'+field(p+".visual","Visuals",{rows:2,ph:"What we see"})+'</div>'
+        + screen
+        + field(p+".vo","Spoken",{rows:2,ph:"What's said, if anything"})
+        + field(p+".notes","Notes",{rows:1})
+        + media(p+".media")
+        + '</div>';
+    }).join("");
+    out += '<div class="row" style="--n:'+n+'">'+hooks+'</div>';
+    if (editing()) out += '<div><button class="mini" data-act="add" data-v="hooks">Add hook</button></div>';
+    out += '<div class="join'+(n===1?' single':'')+'" style="--n:'+n+'"></div>';
+    var holds = b.holds.map(function(h,i){
+      var p = "holds."+i;
+      return '<div class="card"><div class="card-h">👀 Hold'+(b.holds.length > 1 ? ' '+(i+1) : '')+tools(p)+'</div>'
+        + holdScript(h, p)
+        + scenes(h, p)
+        + field(p+".visual","Visuals",{rows:2,ph:"Shot list, b-roll, demo moments"})
+        + field(p+".onScreen","Text on screen",{rows:1})
+        + field(p+".notes","Notes",{rows:1})
+        + media(p+".media")
+        + '</div>';
+    }).join("");
+    out += '<div class="narrow">'+holds+(editing() ? '<div><button class="mini" data-act="add" data-v="holds">Add hold</button></div>' : '')+'</div>';
+    out += '<div class="down"></div>';
+    out += '<div class="narrow">'+card("CTA",
+        field("cta.copy","Copy",{rows:2,ph:"CTA line and end-card text"})
+        + field("cta.visual","Visuals",{rows:2,ph:"When it comes in and how long it stays"})
+        + field("cta.notes","Notes",{rows:1})
+        + media("cta.media"), {keep:true})+'</div>';
+    return out + '</section>';
+  }
+
+  function zoneEdit(){
+    var b = B(), out = '<section class="zone"><div class="zone-h">🎬 Editing notes</div>';
+    out += card("Guidelines", field("guidelines","",{rows:4,ph:"Pacing, captions, music, transitions, brand rules, things to avoid",empty:"No extra guidelines."}), {keep:true});
+    var vo = b.voiceover.map(function(v,i){
+      var p = "voiceover."+i;
+      if (editing()) return '<div class="boxed">'+tools(p)+input(p+".name","Track","e.g. Full VO")+input(p+".voice","Voice","ElevenLabs voice name")
+        + media(p+".media","Add MP3 / WAV") + field(p+".note","Notes",{rows:1}) + '</div>';
+      return '<div class="f">'+(v.name?'<div class="f-l center">'+esc(v.name)+'</div>':'')+(v.voice?'<div class="f-hint center">'+esc(v.voice)+'</div>':'')+media(p+".media")+(v.note?'<div class="f-v center">'+txt(v.note)+'</div>':'')+'</div>';
+    }).join("");
+    if (editing()) vo += '<button class="mini" data-act="add" data-v="voiceover">Add voiceover</button>';
+    out += card("Voiceover", vo);
+    out += card("Files &amp; folders", media("links","Add file"));
+    out += b.sections.map(function(x,i){
+      var p = "sections."+i;
+      return card(editing() ? '<input class="in" id="'+fid(p+".title")+'" data-path="'+p+'.title" value="'+esc(x.title||"")+'" placeholder="Section title">' : esc(x.title||"Notes"),
+        field(p+".body","",{rows:3,ph:"Anything else the editor needs"}) + media(p+".media"), {tools:tools(p), keep:editing()});
+    }).join("");
+    if (editing()) out += '<button class="mini" data-act="add" data-v="sections">Add section</button>';
+    return out + '</section>';
+  }
+
+  /* Headline preview: the text in a frame at the ad's real shape, line breaks exactly as typed,
+     each line kept on one line and the whole block scaled to fit the safe area. */
+  function ratio(b){
+    var order = [["9x16","9/16","9:16"],["4x5","4/5","4:5"],["1x1","1/1","1:1"],["16x9","16/9","16:9"]];
+    for (var i = 0; i < order.length; i++) if ((b.sizes||[]).indexOf(order[i][0]) > -1) return order[i];
+    return order[0];
+  }
+  function frame(text, forPath){
+    var r = ratio(B()), t = String(text || "").replace(/\s+$/,"").replace(/^\s*\n/,"");
+    return '<div class="frame" style="--ar:'+r[1]+'"><span class="frame-text"'+(forPath ? ' data-for="'+forPath+'"' : '')+'>'+esc(t)+'</span></div>'
+      + '<div class="frame-cap">'+r[2]+' preview · headline position'+(forPath ? ' · updates as you type' : '')+'</div>';
+  }
+  function fitFrames(){
+    // Line the frames up across hooks: every Visuals block in a row gets the tallest one's height.
+    app.querySelectorAll(".row").forEach(function(row){
+      var hv = row.querySelectorAll(".hv"), max = 0;
+      hv.forEach(function(x){ x.style.minHeight = ""; max = Math.max(max, x.offsetHeight); });
+      hv.forEach(function(x){ x.style.minHeight = max + "px"; });
+    });
+    app.querySelectorAll(".frame-text").forEach(function(t){
+      var box = t.parentNode, w = box.clientWidth * 0.8, h = box.clientHeight * 0.8;
+      if (!w) return;
+      var size = Math.min(w * 0.095, 42);
+      t.style.fontSize = size + "px";
+      var k = Math.min(1, w / (t.offsetWidth || 1), h / (t.offsetHeight || 1));
+      if (k < 1) t.style.fontSize = Math.max(7, Math.floor(size * k * 10) / 10) + "px";
+    });
+  }
+  var fitTimer = null;
+  window.addEventListener("resize", function(){ clearTimeout(fitTimer); fitTimer = setTimeout(fitFrames, 80); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ fitFrames(); });
+
+  function render(){
+    if (!briefs.length && !draft){
+      app.innerHTML = top() + '<div class="loading">No briefs yet. Click <b>New brief</b> to start one.</div>';
+      return;
+    }
+    var b = B(), upd = b.updated ? new Date(b.updated) : null;
+    app.innerHTML = top() + titleBlock() + memoBlock() + '<div class="board">'+zoneBrief()+zoneStructure()+zoneEdit()+'</div>'
+      + '<footer class="foot"><span>'+(upd && !isNaN(upd) ? 'Updated '+upd.toLocaleString(undefined,{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}) : '')+'</span>'
+      + '<span>'+(READONLY ? 'Questions about the brief? Message whoever sent it.' : esc(briefs.length+' '+(briefs.length===1?'brief':'briefs')+' saved in shared/creative-briefs/briefs'))+'</span></footer>';
+    app.querySelectorAll("textarea.in").forEach(grow);
+    fitFrames();
+  }
+  function grow(t){ t.style.height = "auto"; t.style.height = (t.scrollHeight + 2) + "px"; }
+  function say(text,kind){ msg = {text:text||"", kind:kind||""}; render(); }
+
+  /* ---------- server calls ---------- */
+  function api(method, url, body, headers){
+    return fetch(url, {method:method, body:body, headers:headers || (body ? {"Content-Type":"application/json"} : undefined)})
+      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ if (!r.ok) throw new Error(j.error || ("Error " + r.status)); return j; }); });
+  }
+  function goTo(i){
+    cur = Math.max(0, Math.min(i, briefs.length-1)); armDelete = false;
+    try { history.replaceState(null, "", "#" + briefs[cur].id); } catch(e){}
+    msg = {text:"",kind:""}; render(); window.scrollTo(0,0);
+  }
+
+  /* ---------- events ---------- */
+  app.addEventListener("input", function(e){
+    var t = e.target, p = t.getAttribute && t.getAttribute("data-path"); if (!p || !draft) return;
+    setPath(draft, p, t.value);
+    var pv = app.querySelector('.frame-text[data-for="'+p+'"]');
+    if (pv){ pv.textContent = t.value.replace(/\s+$/,"").replace(/^\s*\n/,""); fitFrames(); }
+    if (t.tagName === "TEXTAREA") grow(t);
+  });
+  app.addEventListener("toggle", function(e){ if (e.target.classList && e.target.classList.contains("memo")) memoOpen = e.target.open; }, true);
+  app.addEventListener("change", function(e){
+    var t = e.target;
+    if (t.id === "pick"){ goTo(Number(t.value)); return; }
+    if (t.getAttribute && t.getAttribute("data-rerender")) render();
+  });
+  app.addEventListener("click", function(e){
+    var el = e.target.closest("[data-act]"); if (!el || busy) return;
+    var act = el.getAttribute("data-act"), p = el.getAttribute("data-path"), v = el.getAttribute("data-v");
+    if (act === "dplay"){ var fr = document.createElement("iframe"); fr.className = "dv-frame"; fr.allow = "autoplay; fullscreen"; fr.src = "https://drive.google.com/file/d/"+el.getAttribute("data-id")+"/preview"; el.replaceWith(fr); return; }
+    if (act === "copyscript"){ copyText(el.getAttribute("data-text") || "").then(function(){ el.textContent = "Copied"; setTimeout(function(){ el.textContent = "Copy script"; }, 1500); }); return; }
+    if (act !== "delete") armDelete = false;
+    if (act === "edit"){ draft = clone(briefs[cur]); isNew = false; msg = {text:"",kind:""}; render(); return; }
+    if (act === "new"){ draft = blankBrief(); isNew = true; msg = {text:"",kind:""}; render(); window.scrollTo(0,0); return; }
+    if (act === "copylink"){ copyText(B().siteLink).then(function(){ say("Copied: " + B().siteLink, "good"); }); return; }
+    if (act === "dup"){ draft = clone(briefs[cur]); delete draft.siteLink; draft.id = newId(); draft.title = (draft.title || "Untitled") + " (copy)"; draft.status = "Draft"; delete draft.updated; isNew = true; msg = {text:"",kind:""}; render(); window.scrollTo(0,0); return; }
+    if (act === "cancel"){ draft = null; isNew = false; msg = {text:"",kind:""}; render(); return; }
+    if (act === "save"){
+      busy = true; render();
+      api("PUT", "/api/briefs/" + encodeURIComponent(draft.id), JSON.stringify(draft)).then(function(saved){
+        normalize(saved);
+        var i = briefs.findIndex(function(b){ return b.id === saved.id; });
+        if (i > -1) briefs[i] = saved; else { briefs.unshift(saved); i = 0; }
+        draft = null; isNew = false; busy = false; cur = i;
+        try { history.replaceState(null, "", "#" + saved.id); } catch(e){}
+        say("Saved.", "good");
+      }).catch(function(err){ busy = false; say("Couldn't save: " + err.message + ". Is the briefs server still running?", "err"); });
+      return;
+    }
+    if (act === "delete"){
+      if (!armDelete){ armDelete = true; render(); return; }
+      armDelete = false; busy = true; render();
+      api("DELETE", "/api/briefs/" + encodeURIComponent(draft.id)).then(function(){
+        briefs.splice(cur,1); draft = null; busy = false; cur = 0;
+        say("Brief deleted. A copy is kept in briefs/.deleted.", "good");
+      }).catch(function(err){ busy = false; say("Couldn't delete: " + err.message, "err"); });
+      return;
+    }
+    if (act === "share"){
+      busy = true; render();
+      api("POST", "/api/export/" + encodeURIComponent(briefs[cur].id)).then(function(r){
+        busy = false;
+        var note = r.embedded && r.embedded.length ? " " + r.embedded.length + " clip(s) aren't in the Drive folder yet, so they're packed inside the file: " + r.embedded.join(", ") + "." : "";
+        if (r.link){ waitLive(briefs[cur], r.link); }
+        else say("Saved " + r.file + " (" + r.mb + " MB) in " + r.folder + ". " + (r.linked ? r.linked + " clips play from Google Drive. " : "") + "Send that file to the editor; it opens in any browser, read-only." + note, note ? "err" : "good");
+      }).catch(function(err){ busy = false; say("Couldn't build the file: " + err.message, "err"); });
+      return;
+    }
+    if (act === "type"){ draft.adType = v; render(); return; }
+    if (act === "size"){ var s = draft.sizes, k = s.indexOf(v); if (k > -1) s.splice(k,1); else s.push(v); render(); return; }
+    if (act === "add"){
+      var blank = {hooks:{visual:"",onScreen:"",vo:"",notes:"",media:[]}, holds:{script:"",onScreen:"",visual:"",notes:"",media:[]},
+        references:{tag:"inspiration",title:"",note:"",media:[]}, voiceover:{name:"",voice:"",note:"",media:[]}, sections:{title:"",body:"",media:[]}}[v];
+      draft[v].push(blank); render(); return;
+    }
+    if (act === "addbeat"){ var hp = p.split(".").slice(0,2).join("."), h = getPath(draft, hp); h.beats = h.beats || []; h.beats.push({text:"",vo:"",visual:"",shoot:"library",media:[]}); render(); return; }
+    if (act === "del"){ var ks = p.split("."), idx = Number(ks.pop()); getPath(draft, ks.join(".")).splice(idx,1); render(); return; }
+    if (act === "link"){ getPath(draft,p).push({kind:"link",url:"",name:""}); render(); var ins = app.querySelectorAll('[data-path^="'+p+'."][data-path$=".url"]'); if (ins.length) ins[ins.length-1].focus(); return; }
+    if (act === "file"){ fileTarget = p; fileInput.value = ""; fileInput.click(); return; }
+  });
+  fileInput.addEventListener("change", function(){
+    var files = Array.prototype.slice.call(fileInput.files || []); if (!files.length || !fileTarget || !draft) return;
+    var target = fileTarget, errs = [];
+    busy = true; say("Uploading " + plural(files.length,"file") + "…");
+    files.reduce(function(chain, f){
+      return chain.then(function(){
+        var ext = (f.name.split(".").pop() || "").toLowerCase();
+        var kind = /^(mp4|mov|webm)$/.test(ext) ? "video" : /^(mp3|wav|m4a)$/.test(ext) ? "audio" : /^(png|jpe?g|webp|gif)$/.test(ext) ? "image" : "file";
+        return api("POST", "/api/media?name=" + encodeURIComponent(f.name), f, {"Content-Type":"application/octet-stream"})
+          .then(function(r){ getPath(draft,target).push({kind:kind, name:f.name, src:r.src}); })
+          .catch(function(err){ errs.push(err.message); });
+      });
+    }, Promise.resolve()).then(function(){
+      busy = false;
+      say(errs.length ? errs.join(" ") : "Uploaded. Save the brief to keep it.", errs.length ? "err" : "");
+    });
+  });
+
+  /* ---------- start ---------- */
+  if (READONLY){
+    try { briefs = [normalize(JSON.parse(exportText))]; } catch(e){ app.innerHTML = '<p class="loading">This brief file is damaged. Ask for a new copy.</p>'; return; }
+    render();
+  } else if (location.protocol === "file:"){
+    app.innerHTML = '<p class="loading">Open the briefs app with <b>Open Briefs.command</b> (double-click it in shared/creative-briefs).</p>';
+  } else {
+    api("GET", "/api/briefs").then(function(list){
+      briefs = list.map(normalize);
+      // Chronological by CRID number, the same rule as the server (this guards a stale server). Briefs without a
+      // CRID follow, by their "order" number, then as the server sent them. Never sort by "order" ahead of the CRID:
+      // renumbered briefs keep old order numbers and came out of sequence (Josh, 2026-11-30).
+      function cridNum(b){ var m = /CRID\s*0*(\d+)/i.exec(String(b.crid || b.title || "")); return m ? +m[1] : null; }
+      briefs = briefs.map(function(b,i){ return [b,i]; }).sort(function(x,y){
+        var a = cridNum(x[0]), c = cridNum(y[0]);
+        if (a !== null && c !== null && a !== c) return a - c;
+        if ((a === null) !== (c === null)) return a !== null ? -1 : 1;
+        var o = typeof x[0].order === "number", q = typeof y[0].order === "number";
+        if (o && q && x[0].order !== y[0].order) return x[0].order - y[0].order;
+        if (o !== q) return o ? -1 : 1;
+        return x[1] - y[1];
+      }).map(function(p){ return p[0]; });
+      var h = (location.hash || "").replace(/^#/,""), i = briefs.findIndex(function(b){ return b.id === h; });
+      cur = i > -1 ? i : 0;
+      render();
+    }).catch(function(err){ app.innerHTML = '<p class="loading">Couldn\'t load briefs: ' + esc(err.message) + '</p>'; });
+  }
+})();
+</script>
+</body>
+</html>
